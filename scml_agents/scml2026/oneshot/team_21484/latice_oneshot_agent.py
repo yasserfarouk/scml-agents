@@ -6099,7 +6099,9 @@ class LatticeOneShotAgent(OneShotSyncAgent):
         return self._get_sd_ratio2()
 
     def _get_sd_ratio2(self) -> float:
-        offers = self.awi.current_offers
+        # a started negotiation without a standing offer maps to None (e.g. after a discarded
+        # invalid offer): only real offers count, otherwise use the virtual-offer branch below
+        offers = {k: v for k, v in self.awi.current_offers.items() if v is not None}
         if offers:
             shortfall_loss, disposal_loss = self._calculate_losses(offers)
             source = "current_offers"

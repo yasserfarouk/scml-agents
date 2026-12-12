@@ -17,6 +17,9 @@ Unreleased
   within 16 minutes
 * Fixing a ZeroDivisionError in Agent97 (2021 oneshot) when it responds at the
   first round of a negotiation with no remaining needs
+* Fixing LatticeOneShotAgent (2026 oneshot), which unpacked a None current
+  offer (a started negotiation without a standing offer, common under the
+  SCML 2027 rules)
 * Removing OkAgent (2026 standard) from ``FAILING_AGENTS``: it runs under the
   current NegMAS and SCML
 * Adding a compatibility harness (``python -m tests.compat_harness``) that runs
