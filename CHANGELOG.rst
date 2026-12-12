@@ -1,6 +1,28 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+* Letting Shochan (2023 oneshot) run when the price issue has a single value
+  (the single-price rule planned for SCML 2027)
+* Fixing QlAgent (2021 oneshot) and AdaptiveQlAgent (2022 oneshot), which read
+  a None NMI in their end-of-negotiation callbacks under current NegMAS; the
+  latter also failed to reload its own saved Q tables under numpy 2 and crashed
+  when all its actions tied. Both are no longer listed in ``FAILING_AGENTS``
+  (they never needed scikit-learn)
+* Fixing GoldfishParetoEmpiricalGodfatherAgent (2021 oneshot), which lost the
+  NMIs of ended negotiations under current NegMAS; it stays in
+  ``FAILING_AGENTS`` because it is too slow for the 2021 test world
+* Fixing a ZeroDivisionError in Agent97 (2021 oneshot) when it responds at the
+  first round of a negotiation with no remaining needs
+* Removing OkAgent (2026 standard) from ``FAILING_AGENTS``: it runs under the
+  current NegMAS and SCML
+* Adding a compatibility harness (``python -m tests.compat_harness``) that runs
+  every OneShot and Std agent next to SCML's built-in agents under the 2024 and
+  2027 rules and reports import errors, crashes, exceptions and invalid offers
+  per agent (``SCMLAGENTS_RUN_COMPAT=true`` runs it from pytest)
+
 0.5.2 (2026.09.02)
 -------------------
 
