@@ -474,7 +474,6 @@ FAILING_AGENTS: dict[str, str] = {
     "scml_agents.scml2021.standard.team_78.YIYAgent": "Needs scikit-learn<=1.3.* and is tested on python 3.10 only",
     "scml_agents.scml2021.standard.team_mediocre.Mediocre": "Internal lookup KeyError under current pandas/numpy (uninitialised -1 state not in index)",
     "scml_agents.scml2021.oneshot.team_corleone.GoldfishParetoEmpiricalGodfatherAgent": "Runs, but a 10-step SCML2020OneShotWorld (wide price range, as in tests/test_scml2021.py) takes over 15 minutes",
-    "scml_agents.scml2026.standard.team_20941.okagent.OkAgent": "Accesses NegotiatorInfo.nmi which no longer exists in scml>=0.8 (AttributeError at run time)",
 }
 
 

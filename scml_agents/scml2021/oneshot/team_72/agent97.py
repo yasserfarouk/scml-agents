@@ -380,8 +380,9 @@ class Agent97(OneShotAgent):
         my_needs = self._needed(negotiator_id)
         if my_needs <= 0:
             if self._is_selling(nmi):
+                # the threshold grows without bound as step -> 0: nothing is accepted at step 0
                 if offer[UNIT_PRICE] >= nmi.issues[UNIT_PRICE].max_value * (
-                    nmi.n_steps / state.step
+                    nmi.n_steps / state.step if state.step else float("inf")
                 ):
                     return ResponseType.ACCEPT_OFFER
                 else:
