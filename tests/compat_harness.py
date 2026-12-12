@@ -77,7 +77,7 @@ RULES_2027: dict[str, dict[str, Any]] = {
         price_range_anchor="catalog",
         price_range_fraction=0.25,
         cap_exogenous_quantities=True,
-        idle_line_cost=0.2,
+        idle_line_cost_fraction=0.2,
         private_scoring_ufun=True,
     ),
 }
@@ -106,7 +106,7 @@ EXPECTED_2027: dict[str, dict[str, Any]] = {
         price_range_anchor="catalog",
         price_range_fraction=0.25,
         cap_exogenous_quantities=True,
-        idle_line_cost=0.2,
+        idle_line_cost_fraction=0.2,
         private_scoring_ufun=True,
     ),
 }
