@@ -21,6 +21,8 @@ To test an unreleased SCML, put its ``src`` first on ``PYTHONPATH`` (and set
 Rule sets:
 
 - ``2024``: ``SCML2024OneShotWorld`` / ``SCML2024StdWorld`` with no extra settings.
+- ``2025``, ``2026`` (optional): the ``SCML2025*``/``SCML2026*`` world classes, no extra settings
+  (the 2024 classes, labelled as such, when the SCML in use has none).
 - ``2027``: ``SCML2027OneShotWorld`` / ``SCML2027StdWorld`` (falling back to the 2024 classes
   when the SCML in use has no 2027 class) plus the provisional 2027 settings in
   ``RULES_2027`` below. With ``--final`` none of those settings is passed: the 2027 world
@@ -143,14 +145,10 @@ def _quiet():
 
 
 def _world_classes(track: str, rules: str):
-    if track == "oneshot":
-        mod = importlib.import_module("scml.oneshot")
-        base, new = "SCML2024OneShotWorld", "SCML2027OneShotWorld"
-    else:
-        mod = importlib.import_module("scml.std")
-        base, new = "SCML2024StdWorld", "SCML2027StdWorld"
-    if rules == "2024":
-        return getattr(mod, base), base
+    """The world class for a rule year; the 2024 class (labelled as such) when this SCML has none."""
+    mod = importlib.import_module("scml.oneshot" if track == "oneshot" else "scml.std")
+    kind = "OneShot" if track == "oneshot" else "Std"
+    base, new = f"SCML2024{kind}World", f"SCML{rules}{kind}World"
     if hasattr(mod, new):
         return getattr(mod, new), new
     return getattr(mod, base), f"{base} (no {new} in this SCML)"
@@ -241,7 +239,7 @@ def _run_world(
     track: str, cls, rules: str, seed: int, n_steps: int, final: bool
 ) -> dict[str, Any]:
     world_cls, world_name = _world_classes(track, rules)
-    settings = {} if (rules == "2024" or final) else dict(RULES_2027[track])
+    settings = dict(RULES_2027[track]) if (rules == "2027" and not final) else {}
     gen_kw, world_kw, dropped = split_rule_kwargs(world_cls, settings)
     rec: dict[str, Any] = dict(world=world_name, dropped_settings=dropped)
     random.seed(seed)
@@ -318,6 +316,8 @@ def _run_world(
                 mismatch[k] = (
                     got if isinstance(got, (bool, int, float, str)) else repr(got)
                 )
+        if inv is None:
+            mismatch["invalid_offers"] = "<not recorded>"
         rec["rules_mismatch"] = mismatch
     return rec
 
@@ -719,7 +719,11 @@ def main(argv=None):
         "--track", nargs="+", default=["oneshot", "std"], choices=["oneshot", "std"]
     )
     ap.add_argument(
-        "--rules", nargs="+", default=["2024", "2027"], choices=["2024", "2027"]
+        "--rules",
+        nargs="+",
+        default=["2024", "2027"],
+        choices=["2024", "2025", "2026", "2027"],
+        help="rule sets: SCML<year>OneShotWorld/StdWorld (2027 adds RULES_2027 unless --final)",
     )
     ap.add_argument("--years", nargs="*", type=int, default=None)
     ap.add_argument("--seeds", nargs="+", type=int, default=[1])
