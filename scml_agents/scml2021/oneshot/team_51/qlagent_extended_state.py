@@ -520,6 +520,10 @@ class QlAgent(OneShotAgent):
         DEBUG_PRINT("on_negotiation_success, " + partner)
 
         nmi = self.get_nmi(partner)
+        # current negmas detaches the negotiator before this callback, so get_nmi() is None here;
+        # the mechanism argument is the same negotiation's NMI
+        if nmi is None:
+            nmi = mechanism
         unit_price_issue = nmi.issues[OFFER_FIELD_IDX.UNIT_PRICE]
         quantity_issue = nmi.issues[OFFER_FIELD_IDX.QUANTITY]
         # print("QL p range : " + str(unit_price_issue))
@@ -738,6 +742,10 @@ class QlAgent(OneShotAgent):
         if partner not in self.negotiators.keys():
             return None
         nmi = self.get_nmi(partner)
+        # current negmas detaches the negotiator before this callback, so get_nmi() is None here;
+        # the mechanism argument is the same negotiation's NMI
+        if nmi is None:
+            nmi = mechanism
         if nmi is None:
             return None
         unit_price_issue = nmi.issues[OFFER_FIELD_IDX.UNIT_PRICE]

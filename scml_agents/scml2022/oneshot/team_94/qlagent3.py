@@ -1,6 +1,7 @@
 #!/usr/bin/env python
 import ast
 import math
+import re
 import random
 
 # other libraries
@@ -25,6 +26,13 @@ DEBUG2 = False  # True <-> major debug prints ("type #2")
 ENABLE_GRAPH = False  # True <-> enabling graphs in end of run (reward to time - learning curve and estimated balance to time)
 TO_SUBMISSION = True  # True <-> for submission to SCML (tournament not running)
 SAVE_LEARNING_DB = True  # True <-> save the learning DB (Q tables) to files
+
+
+def _literal_eval_q(text):
+    """`ast.literal_eval` of a saved Q table. Under numpy>=2 `str()` of the table writes scalars as
+    e.g. `np.float64(1.5)`, which literal_eval rejects; unwrap them to the plain numbers numpy 1 wrote."""
+    return ast.literal_eval(re.sub(r"np\.[a-z_]+[0-9]*\(([^()]*)\)", r"\1", text))
+
 
 # consts to control price range min and max for agent. 1 - use the sim range and no "stretching" or "squizing" the range
 G_C_MX_V = 1  # .2
@@ -182,7 +190,7 @@ class AdaptiveQlAgent(OneShotAgent):
                 # with open('q_seller.pickle', 'rb') as handle:
                 #     self.learned_q_seller_t = pickle.load(handle)
                 with open("q_seller.txt") as handle_s:
-                    self.learned_q_seller_t = ast.literal_eval(handle_s.read())
+                    self.learned_q_seller_t = _literal_eval_q(handle_s.read())
                 DEBUG_PRINT("UPLOADED FROM q_seller.pickle")
             except FileNotFoundError:
                 self.load_q = False
@@ -191,7 +199,7 @@ class AdaptiveQlAgent(OneShotAgent):
                 # with open('q_buyer.pickle', 'rb') as handle:
                 #     self.learned_q_buyer_t = pickle.load(handle)
                 with open("q_buyer.txt") as handle_b:
-                    self.learned_q_buyer_t = ast.literal_eval(handle_b.read())
+                    self.learned_q_buyer_t = _literal_eval_q(handle_b.read())
                 DEBUG_PRINT("UPLOADED FROM q_buyer.pickle")
             except FileNotFoundError:
                 self.load_q = False
@@ -457,6 +465,10 @@ class AdaptiveQlAgent(OneShotAgent):
         DEBUG_PRINT("on_negotiation_success, " + partner)
 
         ami = self.get_nmi(partner)
+        # current negmas detaches the negotiator before this callback, so get_nmi() is None here;
+        # the mechanism argument is the same negotiation's NMI
+        if ami is None:
+            ami = mechanism
         unit_price_issue = ami.issues[OFFER_FIELD_IDX.UNIT_PRICE]
         quantity_issue = ami.issues[OFFER_FIELD_IDX.QUANTITY]
         # print("QL p range : " + str(unit_price_issue))
@@ -672,6 +684,10 @@ class AdaptiveQlAgent(OneShotAgent):
         DEBUG_PRINT("on_negotiation_failure, " + partner)
 
         ami = self.get_nmi(partner)
+        # current negmas detaches the negotiator before this callback, so get_nmi() is None here;
+        # the mechanism argument is the same negotiation's NMI
+        if ami is None:
+            ami = mechanism
         unit_price_issue = ami.issues[OFFER_FIELD_IDX.UNIT_PRICE]
         quantity_issue = ami.issues[OFFER_FIELD_IDX.QUANTITY]
         if self.failure_list[partner]:
@@ -1689,7 +1705,8 @@ class AdaptiveQlAgent(OneShotAgent):
                 for action in q[state_m].keys():
                     if max_q != q[state_m][action]:
                         values.append(q[state_m][action])
-                second_q = max(values)
+                # all actions tied (e.g. a single possible price): there is no distinct second best
+                second_q = max(values) if values else max_q
                 if self.failure_threshold[partner]:
                     if (
                         self.failure_list[partner]

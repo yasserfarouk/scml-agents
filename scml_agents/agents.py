@@ -472,8 +472,6 @@ def _agent(year: int, track: str, team: str) -> str:
 # Hardcoded FAILING_AGENTS to avoid imports
 FAILING_AGENTS: dict[str, str] = {
     "scml_agents.scml2021.standard.team_78.YIYAgent": "Needs scikit-learn<=1.3.* and is tested on python 3.10 only",
-    "scml_agents.scml2021.oneshot.team_51.QlAgent": "Needs scikit-learn<=1.3.* and is tested on python 3.10 only",
-    "scml_agents.scml2022.oneshot.team_94.AdaptiveQlAgent": "Needs scikit-learn<=1.3.* and is tested on python 3.10 only; also accesses NegotiatorInfo.nmi (None) under current negmas",
     "scml_agents.scml2021.standard.team_mediocre.Mediocre": "Internal lookup KeyError under current pandas/numpy (uninitialised -1 state not in index)",
     "scml_agents.scml2021.oneshot.team_corleone.GoldfishParetoEmpiricalGodfatherAgent": "Accesses offer_set on a None nmi/state under current negmas (AttributeError at run time)",
     "scml_agents.scml2026.standard.team_20941.okagent.OkAgent": "Accesses NegotiatorInfo.nmi which no longer exists in scml>=0.8 (AttributeError at run time)",
