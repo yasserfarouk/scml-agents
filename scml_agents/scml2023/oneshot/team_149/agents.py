@@ -342,8 +342,10 @@ class Shochan(AdaptiveAgent):
         offer = [-1] * 3
         offer[TIME] = self.awi.current_step
 
-        umin = ami.issues[UNIT_PRICE].value_at(0)
-        umax = ami.issues[UNIT_PRICE].value_at(1)
+        # min/max instead of value_at(0)/value_at(1): identical with the two prices of
+        # SCML 2024 and still valid when the price issue has a single value
+        umin = ami.issues[UNIT_PRICE].min_value
+        umax = ami.issues[UNIT_PRICE].max_value
         t = (ami.n_steps - 1 - ami.state.step) / (ami.n_steps - 1)
         t = t**self._e
 
