@@ -827,6 +827,25 @@ class GodfatherAgent(OneShotSyncAgent):
             return None
         return self._get_opp_id_from_nmi(nmi)
 
+    def get_nmi(self, negotiator_id: str):
+        # current negmas clears a negotiator's nmi when its negotiation ends (the negmas of 2021
+        # kept it), while this agent still models every partner of the day: keep that day's nmi
+        nmi = super().get_nmi(negotiator_id)
+        cache = self.__dict__.setdefault("_todays_nmis", {})
+        if nmi is not None:
+            cache[negotiator_id] = (self.awi.current_step, nmi)
+            return nmi
+        step, nmi = cache.get(negotiator_id, (None, None))
+        return nmi if step == self.awi.current_step else None
+
+    def on_negotiation_start(self, negotiator_id, state):
+        self.get_nmi(negotiator_id)  # remember the nmi (see get_nmi)
+        return super().on_negotiation_start(negotiator_id, state)
+
+    def on_negotiation_end(self, negotiator_id, state):
+        self.get_nmi(negotiator_id)  # remember the nmi before negmas clears it (see get_nmi)
+        return super().on_negotiation_end(negotiator_id, state)
+
     def _get_offer_space(self, neg_id: str) -> OfferSpace:
         nmi = self.get_nmi(neg_id)
         if nmi is None:
