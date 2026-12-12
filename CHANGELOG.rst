@@ -13,7 +13,8 @@ Unreleased
   (they never needed scikit-learn)
 * Fixing GoldfishParetoEmpiricalGodfatherAgent (2021 oneshot), which lost the
   NMIs of ended negotiations under current NegMAS; it stays in
-  ``FAILING_AGENTS`` because it is too slow for the 2021 test world
+  ``FAILING_AGENTS`` because a 10-step 2021 test world did not finish
+  within 16 minutes
 * Fixing a ZeroDivisionError in Agent97 (2021 oneshot) when it responds at the
   first round of a negotiation with no remaining needs
 * Removing OkAgent (2026 standard) from ``FAILING_AGENTS``: it runs under the

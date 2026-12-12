@@ -39,8 +39,10 @@ import inspect
 import json
 import os
 import random
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import traceback
 import warnings
@@ -92,13 +94,16 @@ HARNESS_WORLD_KWARGS = dict(
     isolate_agent_exceptions=False,
 )
 
-#: world attributes checked after a 2027 run (attribute -> expected value). In --final mode these
-#: are the values the 2027 world classes are expected to carry themselves.
+#: settings checked after a 2027 run, as world attributes or entries of ``world.info``
+#: (name -> expected value). In --final mode these are the values the 2027 world classes are
+#: expected to carry themselves.
 EXPECTED_2027: dict[str, dict[str, Any]] = {
     "oneshot": dict(single_price=True, private_scoring_ufun=True),
     "std": dict(
         conserve_inventory=True,
         price_range_anchor="catalog",
+        price_range_fraction=0.25,
+        cap_exogenous_quantities=True,
         private_scoring_ufun=True,
     ),
 }
@@ -212,6 +217,26 @@ def _count(d, ids) -> tuple[int, str]:
     return n, first
 
 
+def _invalid_kind(step, offer) -> str:
+    """Rough class of an invalid offer (the issue bounds are not kept in the record)."""
+    if offer is None:
+        return "none"
+    try:
+        q, t, p = offer[0], offer[1], offer[2]
+    except Exception:
+        return "malformed"
+    kinds = []
+    if p != int(p):
+        kinds.append("non-integer price")
+    if q != int(q):
+        kinds.append("non-integer quantity")
+    if q < 1:
+        kinds.append("quantity < 1")
+    if t != step:
+        kinds.append("time != current step")
+    return " + ".join(kinds) or "outside the issue range"
+
+
 def _run_world(
     track: str, cls, rules: str, seed: int, n_steps: int, final: bool
 ) -> dict[str, Any]:
@@ -253,6 +278,9 @@ def _run_world(
         )
     rec["seconds"] = round(time.perf_counter() - t0, 1)
     rec["n_instances"] = len(ids)
+    if not ids and rec["status"] == "ok":
+        rec["status"] = "not_tested"
+        rec["error"] = "generate() placed no instance of the agent in this world"
     rec["agent_exceptions"], first_a = _count(world.agent_exceptions, ids)
     rec["negotiator_exceptions"], first_n = _count(world.negotiator_exceptions, ids)
     rec["simulation_exceptions"] = sum(
@@ -268,11 +296,13 @@ def _run_world(
         None if inv is None else sum(len(inv.get(i, [])) for i in ids)
     )
     if inv is not None:
-        first_inv = next((r for i in ids for r in inv.get(i, [])), None)
-        if first_inv is not None:
-            rec["invalid_example"] = repr(
-                tuple(first_inv[-1]) if first_inv[-1] is not None else None
-            )[:120]
+        kinds: dict[str, int] = {}
+        for i in ids:
+            for r in inv.get(i, []):
+                k = _invalid_kind(r[0], r[-1])
+                kinds[k] = kinds.get(k, 0) + 1
+                rec.setdefault("invalid_example", repr(r[-1])[:120])
+        rec["invalid_kinds"] = kinds
     try:
         scores = world.scores()
         rec["score"] = round(sum(scores[i] for i in ids) / max(1, len(ids)), 4)
@@ -281,13 +311,28 @@ def _run_world(
     if rules == "2027":
         mismatch = {}
         for k, v in EXPECTED_2027[track].items():
-            got = getattr(world, k, "<missing>")
+            got = getattr(
+                world, k, (getattr(world, "info", None) or {}).get(k, "<missing>")
+            )
             if got != v:
                 mismatch[k] = (
                     got if isinstance(got, (bool, int, float, str)) else repr(got)
                 )
         rec["rules_mismatch"] = mismatch
     return rec
+
+
+def rules_2027_available(track: str, final: bool = False) -> tuple[bool, str]:
+    """Whether this SCML can run the 2027 rules of `track` (else the reason)."""
+    world_cls, world_name = _world_classes(track, "2027")
+    if final:
+        if "no SCML2027" in world_name:
+            return False, world_name
+        return True, ""
+    _, _, dropped = split_rule_kwargs(world_cls, RULES_2027[track])
+    if dropped:
+        return False, f"{world_name} does not accept {', '.join(dropped)}"
+    return True, ""
 
 
 def worker(spec: dict[str, Any]) -> None:
@@ -411,12 +456,16 @@ def run_specs(
         PYTHONWARNINGS="ignore",
     )
     root = str(Path(__file__).resolve().parent.parent)
+    env["PYTHONPATH"] = os.pathsep.join(
+        x for x in (os.environ.get("PYTHONPATH", ""), root) if x
+    )
 
     def one(spec):
         payload = dict(
             spec, rules=list(rules), seeds=list(seeds), n_steps=n_steps, final=final
         )
         expected = [(r, s) for r in rules for s in seeds]
+        tmp = tempfile.mkdtemp(prefix="scml-compat-")
         try:
             p = subprocess.run(
                 [
@@ -430,12 +479,14 @@ def run_specs(
                 text=True,
                 timeout=timeout,
                 env=env,
-                cwd=root,
+                cwd=tmp,
             )
             out, rc, err = p.stdout, p.returncode, p.stderr
         except subprocess.TimeoutExpired as e:
             out = e.stdout.decode() if isinstance(e.stdout, bytes) else (e.stdout or "")
             rc, err = "timeout", ""
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
         recs = []
         for line in out.splitlines():
             try:
@@ -529,12 +580,11 @@ def summarize(results, skipped, env, rules) -> str:
             ),
         )
         a["runs"].setdefault(r.get("rules", "-"), []).append(r)
-    n_clean = 0
-    rows = []
+    failures, invalid, clean = [], [], []
     for name, a in sorted(
         agents.items(), key=lambda x: (x[1]["track"], x[1]["year"], x[0])
     ):
-        cells, problems = [], []
+        cells, errors, inv_cells, inv_total = [], [], [], 0
         for ru in rules:
             runs = a["runs"].get(ru) or a["runs"].get("-", [])
             st = sorted({x["status"] for x in runs})
@@ -542,44 +592,82 @@ def summarize(results, skipped, env, rules) -> str:
                 (x.get("agent_exceptions") or 0) + (x.get("negotiator_exceptions") or 0)
                 for x in runs
             )
+            cells.append(f"{'/'.join(st)} exc={exc}")
+            errors += [
+                f"{ru}: {x['status']}: {x.get('error', '')}"
+                for x in runs
+                if x.get("status") != "ok"
+            ]
             inv = [x.get("invalid_offers") for x in runs if "invalid_offers" in x]
-            inv_s = "n/a" if not inv or any(v is None for v in inv) else str(sum(inv))
-            cells.append(f"{'/'.join(st)} exc={exc} inv={inv_s}")
-            if st != ["ok"] or exc:
-                problems += [
-                    x.get("error", "") for x in runs if x.get("status") != "ok"
-                ]
-            if inv_s not in ("0", "n/a"):
-                ex = next(
-                    (x["invalid_example"] for x in runs if x.get("invalid_example")), ""
+            if not inv or any(v is None for v in inv):
+                inv_cells.append("n/a")
+                continue
+            kinds: dict[str, int] = {}
+            for x in runs:
+                for k, v in (x.get("invalid_kinds") or {}).items():
+                    kinds[k] = kinds.get(k, 0) + v
+            inv_total += sum(inv)
+            ex = next(
+                (x["invalid_example"] for x in runs if x.get("invalid_example")), ""
+            )
+            inv_cells.append(
+                str(sum(inv))
+                + (
+                    " ("
+                    + ", ".join(f"{k}: {v}" for k, v in sorted(kinds.items()))
+                    + f"; e.g. {ex})"
+                    if kinds
+                    else ""
                 )
-                problems.append(f"{inv_s} invalid offers under {ru}, e.g. {ex}")
-        if not problems:
-            n_clean += 1
-        rows.append((name, a, cells, problems))
+            )
+        short = name.split(".")[-1]
+        if errors:
+            failures.append((a, short, cells, errors))
+        if inv_total:
+            invalid.append((a, short, inv_cells))
+        if not errors and not inv_total:
+            clean.append(short)
     lines.append(
-        f"{len(agents)} agents run, {n_clean} clean, {len(agents) - n_clean} with problems; {len(skipped)} not applicable."
+        f"{len(agents)} agents run: {len(failures)} with hard failures (import error, crash, "
+        f"exception, timeout), {len(invalid)} with invalid offers, {len(clean)} clean; "
+        f"{len(skipped)} not applicable."
     )
     lines.append("")
-    lines.append(
-        "| track | year | agent | "
-        + " | ".join(f"rules {r}" for r in rules)
-        + " | known failing | first problem |"
-    )
-    lines.append("|---|---|---|" + "---|" * len(rules) + "---|---|")
-    for name, a, cells, problems in rows:
-        if not problems and not a["known"]:
-            continue
-        first = next((p for p in problems if p), "")
+    lines.append("## Hard failures")
+    lines.append("")
+    if failures:
         lines.append(
-            f"| {a['track']} | {a['year']} | {name.split('.')[-1]} | "
-            + " | ".join(cells)
-            + f" | {'yes' if a['known'] else ''} | {first[:160].replace('|', '/')} |"
+            "| track | year | agent | "
+            + " | ".join(f"rules {r}" for r in rules)
+            + " | known failing | first error |"
         )
+        lines.append("|---|---|---|" + "---|" * len(rules) + "---|---|")
+        for a, short, cells, errors in failures:
+            lines.append(
+                f"| {a['track']} | {a['year']} | {short} | "
+                + " | ".join(cells)
+                + f" | {'yes' if a['known'] else ''} | {errors[0][:200].replace('|', '/')} |"
+            )
+    else:
+        lines.append("None.")
     lines.append("")
-    lines.append(
-        "Clean agents: " + ", ".join(n.split(".")[-1] for n, a, c, p in rows if not p)
-    )
+    lines.append("## Invalid offers (discarded by the mechanism; counted per rule set)")
+    lines.append("")
+    if invalid:
+        lines.append(
+            "| track | year | agent | " + " | ".join(f"rules {r}" for r in rules) + " |"
+        )
+        lines.append("|---|---|---|" + "---|" * len(rules))
+        for a, short, inv_cells in invalid:
+            lines.append(
+                f"| {a['track']} | {a['year']} | {short} | "
+                + " | ".join(c.replace("|", "/") for c in inv_cells)
+                + " |"
+            )
+    else:
+        lines.append("None (or not recorded by this SCML).")
+    lines.append("")
+    lines.append("Clean agents: " + ", ".join(clean))
     if skipped:
         lines.append("")
         lines.append(
@@ -589,7 +677,9 @@ def summarize(results, skipped, env, rules) -> str:
     return "\n".join(lines) + "\n"
 
 
-def self_test(rules=("2024",), n_steps=5, workers=3, timeout=300) -> list[str]:
+def self_test(
+    rules=("2024",), n_steps=5, workers=3, timeout=300, final=False
+) -> list[str]:
     """Runs the canary agents and returns the problems the harness failed to flag."""
     canaries = [
         (f"{CANARY_MODULE}.RaiseInStep", "oneshot", "exception"),
@@ -599,7 +689,7 @@ def self_test(rules=("2024",), n_steps=5, workers=3, timeout=300) -> list[str]:
         (f"{CANARY_MODULE}.DoesNotImport", "oneshot", "import_error"),
     ]
     specs = [dict(agent=a, track=t, year="canary") for a, t, _ in canaries]
-    results = run_specs(specs, rules, (1,), n_steps, False, workers, timeout)
+    results = run_specs(specs, rules, (1,), n_steps, final, workers, timeout)
     missed = []
     for agent, _, kind in canaries:
         recs = [r for r in results if r["agent"] == agent]
@@ -659,7 +749,9 @@ def main(argv=None):
         return 0
     _quiet()
     if args.self_test:
-        missed = self_test(tuple(args.rules), workers=min(args.workers, 5))
+        missed = self_test(
+            tuple(args.rules), workers=min(args.workers, 5), final=args.final
+        )
         print("self-test:", "OK" if not missed else "FAILED\n" + "\n".join(missed))
         return 1 if missed else 0
     items = collect_agents(args.track, args.years, args.agent)

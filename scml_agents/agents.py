@@ -473,7 +473,7 @@ def _agent(year: int, track: str, team: str) -> str:
 FAILING_AGENTS: dict[str, str] = {
     "scml_agents.scml2021.standard.team_78.YIYAgent": "Needs scikit-learn<=1.3.* and is tested on python 3.10 only",
     "scml_agents.scml2021.standard.team_mediocre.Mediocre": "Internal lookup KeyError under current pandas/numpy (uninitialised -1 state not in index)",
-    "scml_agents.scml2021.oneshot.team_corleone.GoldfishParetoEmpiricalGodfatherAgent": "Runs, but a 10-step SCML2020OneShotWorld (wide price range, as in tests/test_scml2021.py) takes over 15 minutes",
+    "scml_agents.scml2021.oneshot.team_corleone.GoldfishParetoEmpiricalGodfatherAgent": "Runs under the 2024 and 2027 rules, but a 10-step SCML2020OneShotWorld (wide price range, as in tests/test_scml2021.py) did not finish within 16 minutes (stopped)",
 }
 
 
