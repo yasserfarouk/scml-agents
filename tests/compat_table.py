@@ -197,6 +197,15 @@ def build(args) -> None:
         },
         agents=dict(sorted(agents.items())),
     )
+    notes = (
+        json.loads(TABLE.read_text()).get("notes", [])
+        if args.update and TABLE.exists()
+        else []
+    )
+    if args.note:
+        notes.append(args.note)
+    if notes:
+        table["notes"] = notes
     TABLE.write_text(json.dumps(table, indent=1) + "\n")
     print("wrote", TABLE, len(agents), "agents")
 
@@ -212,6 +221,11 @@ def main(argv=None) -> None:
         "--only", nargs="*", default=None, help="e.g. oneshot:2024 std:2027"
     )
     ap.add_argument("--agent", default=None)
+    ap.add_argument(
+        "--note",
+        default=None,
+        help="build: a note kept in the table (e.g. which SCML commit some cells were run with)",
+    )
     ap.add_argument(
         "--adapted-only",
         action="store_true",

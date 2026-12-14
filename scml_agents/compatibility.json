@@ -165,29 +165,26 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 104,
+    "contracts": 113,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "KeyError: '07Me@1'",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 111,
+    "contracts": 120,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "KeyError: '07Me@1'",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 111,
+    "contracts": 120,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "KeyError: '07Me@1'",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
@@ -233,7 +230,7 @@
    "oneshot:2021": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 399,
+    "invalid_offers": 250,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -241,7 +238,7 @@
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 411,
+    "invalid_offers": 264,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -249,7 +246,7 @@
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 411,
+    "invalid_offers": 264,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -257,7 +254,7 @@
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 402,
+    "invalid_offers": 261,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -265,7 +262,7 @@
    "std:2024": {
     "seeds": 2,
     "contracts": 78,
-    "invalid_offers": 535,
+    "invalid_offers": 307,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -273,7 +270,7 @@
    "std:2027": {
     "seeds": 2,
     "contracts": 77,
-    "invalid_offers": 539,
+    "invalid_offers": 312,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -297,7 +294,7 @@
    "oneshot:2021": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 391,
+    "invalid_offers": 249,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -305,7 +302,7 @@
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 406,
+    "invalid_offers": 256,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -313,7 +310,7 @@
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 406,
+    "invalid_offers": 256,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -321,7 +318,7 @@
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 399,
+    "invalid_offers": 250,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -329,7 +326,7 @@
    "std:2024": {
     "seeds": 2,
     "contracts": 78,
-    "invalid_offers": 536,
+    "invalid_offers": 319,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -337,7 +334,7 @@
    "std:2027": {
     "seeds": 2,
     "contracts": 77,
-    "invalid_offers": 542,
+    "invalid_offers": 312,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -360,56 +357,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 46,
+    "contracts": 50,
+    "invalid_offers": 125,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 58,
+    "contracts": 50,
+    "invalid_offers": 137,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 58,
+    "contracts": 50,
+    "invalid_offers": 137,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 57,
+    "contracts": 50,
+    "invalid_offers": 136,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 8,
-    "invalid_offers": 11,
+    "contracts": 78,
+    "invalid_offers": 209,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 8,
-    "invalid_offers": 11,
+    "contracts": 77,
+    "invalid_offers": 215,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -432,56 +423,56 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 26,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 225,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 26,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 225,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 26,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 225,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 26,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 225,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 78,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 280,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 279,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -504,56 +495,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 78,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -574,56 +559,56 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 81,
-    "invalid_offers": 339,
+    "contracts": 84,
+    "invalid_offers": 190,
     "exceptions": 15,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 82,
-    "invalid_offers": 340,
+    "contracts": 84,
+    "invalid_offers": 189,
     "exceptions": 15,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 82,
-    "invalid_offers": 340,
+    "contracts": 84,
+    "invalid_offers": 189,
     "exceptions": 15,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 81,
-    "invalid_offers": 334,
+    "contracts": 85,
+    "invalid_offers": 190,
     "exceptions": 15,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 103,
-    "invalid_offers": 461,
-    "exceptions": 19,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "contracts": 109,
+    "invalid_offers": 252,
+    "exceptions": 17,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 112,
-    "invalid_offers": 447,
-    "exceptions": 17,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "contracts": 119,
+    "invalid_offers": 243,
+    "exceptions": 21,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -644,56 +629,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 78,
+    "invalid_offers": 270,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 77,
+    "invalid_offers": 274,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -778,56 +757,56 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 1,
+    "contracts": 5,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "ValueError: Cannot find outcomes to use for finding extremes",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 1,
+    "contracts": 5,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "ValueError: Cannot find outcomes to use for finding extremes",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 1,
+    "contracts": 5,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "ValueError: Cannot find outcomes to use for finding extremes",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 87,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 36,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 23,
+    "contracts": 19,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
-    "error": "KeyError: '08Me@1'",
+    "error": "ValueError: Cannot find outcomes to use for finding extremes",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 119,
+    "contracts": 115,
     "invalid_offers": 0,
-    "exceptions": 61,
+    "exceptions": 30,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ",
     "adapted": true
    }
   },
@@ -848,56 +827,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 240,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 244,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 244,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 231,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
     "contracts": 78,
-    "invalid_offers": 489,
-    "exceptions": 3,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "invalid_offers": 308,
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
     "contracts": 77,
-    "invalid_offers": 493,
-    "exceptions": 3,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "invalid_offers": 307,
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -918,56 +891,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 117,
+    "contracts": 121,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 119,
+    "contracts": 123,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 119,
+    "contracts": 123,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 123,
+    "contracts": 127,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 128,
+    "contracts": 136,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 131,
+    "contracts": 139,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -989,7 +956,7 @@
    "oneshot:2021": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 391,
+    "invalid_offers": 249,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -997,7 +964,7 @@
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 406,
+    "invalid_offers": 256,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -1005,7 +972,7 @@
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 406,
+    "invalid_offers": 256,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -1013,7 +980,7 @@
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 399,
+    "invalid_offers": 250,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -1021,7 +988,7 @@
    "std:2024": {
     "seeds": 2,
     "contracts": 78,
-    "invalid_offers": 536,
+    "invalid_offers": 319,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -1029,7 +996,7 @@
    "std:2027": {
     "seeds": 2,
     "contracts": 77,
-    "invalid_offers": 542,
+    "invalid_offers": 312,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -1052,56 +1019,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 93,
+    "contracts": 97,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 114,
+    "contracts": 118,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 114,
+    "contracts": 118,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 72,
+    "contracts": 76,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 18,
+    "contracts": 154,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "KeyError: '14Ag@1'",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 149,
+    "contracts": 156,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -1149,11 +1110,11 @@
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 14,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 10,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ",
     "adapted": true
    },
    "std:2024": {
@@ -1167,11 +1128,11 @@
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 119,
+    "contracts": 127,
     "invalid_offers": 0,
     "exceptions": 11,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ",
     "adapted": true
    }
   },
@@ -1262,56 +1223,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 13,
+    "contracts": 136,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Be@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 112,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Be@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 112,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Be@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 194,
+    "contracts": 195,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 19,
+    "contracts": 196,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08Be@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 210,
+    "contracts": 196,
     "invalid_offers": 0,
-    "exceptions": 12,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -1332,56 +1287,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 129,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09MMM@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 127,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09MMM@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 127,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09MMM@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 127,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 17,
+    "contracts": 184,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08MMM@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 190,
+    "contracts": 188,
     "invalid_offers": 0,
-    "exceptions": 12,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -1402,56 +1351,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 1,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 1,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 1,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 78,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2003,54 +1946,54 @@
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "AttributeError: 'CharliesAgent' object has no attribute 'scheduled_buyer_contracts'",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "AttributeError: 'CharliesAgent' object has no attribute 'scheduled_buyer_contracts'",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "AttributeError: 'CharliesAgent' object has no attribute 'scheduled_buyer_contracts'",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 36,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 275,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 10,
+    "exceptions": 20,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "AttributeError: 'CharliesAgent' object has no attribute 'scheduled_buyer_contracts'",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 359,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -2072,7 +2015,7 @@
    "oneshot:2021": {
     "seeds": 2,
     "contracts": 54,
-    "invalid_offers": 393,
+    "invalid_offers": 249,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2080,7 +2023,7 @@
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 405,
+    "invalid_offers": 261,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2088,7 +2031,7 @@
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 405,
+    "invalid_offers": 261,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2096,27 +2039,25 @@
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 401,
+    "invalid_offers": 252,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 31,
+    "contracts": 78,
     "invalid_offers": 44,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 31,
-    "invalid_offers": 46,
+    "contracts": 77,
+    "invalid_offers": 43,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2137,56 +2078,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 54,
+    "contracts": 50,
+    "invalid_offers": 138,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 78,
+    "invalid_offers": 278,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 77,
+    "invalid_offers": 290,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2207,56 +2142,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 22,
-    "invalid_offers": 2,
+    "contracts": 128,
+    "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "ValueError: attempt to get argmax of an empty sequence",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 22,
-    "invalid_offers": 2,
+    "contracts": 132,
+    "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "ValueError: attempt to get argmax of an empty sequence",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 22,
-    "invalid_offers": 2,
+    "contracts": 132,
+    "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "ValueError: attempt to get argmax of an empty sequence",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 55,
-    "invalid_offers": 16,
-    "exceptions": 75,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "contracts": 131,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 19,
-    "invalid_offers": 2,
+    "contracts": 276,
+    "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "ValueError: attempt to get argmax of an empty sequence",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 137,
+    "contracts": 253,
     "invalid_offers": 0,
-    "exceptions": 66,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2277,56 +2206,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 117,
+    "contracts": 121,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 117,
+    "contracts": 121,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 117,
+    "contracts": 121,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 124,
+    "contracts": 128,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 129,
+    "contracts": 137,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 134,
+    "contracts": 142,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2347,56 +2270,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 78,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2417,56 +2334,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 46,
+    "contracts": 50,
+    "invalid_offers": 125,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 58,
+    "contracts": 50,
+    "invalid_offers": 137,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 58,
+    "contracts": 50,
+    "invalid_offers": 137,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 14,
-    "invalid_offers": 57,
+    "contracts": 50,
+    "invalid_offers": 136,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 8,
-    "invalid_offers": 11,
+    "contracts": 78,
+    "invalid_offers": 209,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 8,
-    "invalid_offers": 11,
+    "contracts": 77,
+    "invalid_offers": 215,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2514,29 +2425,27 @@
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 84,
+    "contracts": 88,
     "invalid_offers": 0,
     "exceptions": 272,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 100,
+    "contracts": 108,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 102,
+    "contracts": 110,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2557,56 +2466,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 111,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Po@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 113,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Po@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 113,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Po@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 124,
+    "contracts": 112,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 19,
+    "contracts": 170,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08Po@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 175,
+    "contracts": 150,
     "invalid_offers": 0,
-    "exceptions": 13,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2660,7 +2563,7 @@
     "invalid_offers": 0,
     "exceptions": 263,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
@@ -2678,7 +2581,7 @@
     "invalid_offers": 0,
     "exceptions": 326,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -2700,7 +2603,7 @@
    "oneshot:2021": {
     "seeds": 2,
     "contracts": 51,
-    "invalid_offers": 438,
+    "invalid_offers": 278,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2708,7 +2611,7 @@
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 452,
+    "invalid_offers": 298,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2716,7 +2619,7 @@
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 452,
+    "invalid_offers": 298,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2724,7 +2627,7 @@
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 446,
+    "invalid_offers": 281,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2732,7 +2635,7 @@
    "std:2024": {
     "seeds": 2,
     "contracts": 78,
-    "invalid_offers": 587,
+    "invalid_offers": 325,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2740,7 +2643,7 @@
    "std:2027": {
     "seeds": 2,
     "contracts": 77,
-    "invalid_offers": 584,
+    "invalid_offers": 326,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -2763,56 +2666,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 126,
+    "contracts": 134,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 118,
+    "contracts": 126,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2833,56 +2730,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 121,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M44@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 124,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M44@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 124,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M44@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 124,
+    "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 19,
+    "contracts": 193,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08M44@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 174,
+    "contracts": 170,
     "invalid_offers": 0,
-    "exceptions": 13,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2903,56 +2794,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 36,
+    "contracts": 50,
+    "invalid_offers": 126,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 36,
+    "contracts": 50,
+    "invalid_offers": 126,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 36,
+    "contracts": 50,
+    "invalid_offers": 126,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 36,
+    "contracts": 50,
+    "invalid_offers": 126,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 173,
+    "invalid_offers": 72,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 208,
+    "invalid_offers": 6,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -2973,56 +2858,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 134,
+    "invalid_offers": 156,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 149,
+    "invalid_offers": 140,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -3046,54 +2925,54 @@
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 26,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 77,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 10,
+    "exceptions": 20,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 118,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -3114,56 +2993,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M5@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 125,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M5@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 125,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M5@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 124,
+    "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 14,
+    "contracts": 160,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08M5@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 142,
+    "contracts": 140,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -3761,54 +3634,54 @@
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 6,
+    "exceptions": 17,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 26,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 77,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
     "contracts": 0,
     "invalid_offers": 0,
-    "exceptions": 10,
+    "exceptions": 20,
     "status": "crash",
-    "error": "AssertionError: ",
+    "error": "IndexError: tuple index out of range",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 118,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -3829,38 +3702,38 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 13,
+    "contracts": 140,
     "invalid_offers": 0,
-    "exceptions": 5,
-    "status": "crash",
-    "error": "KeyError: '09Sk@1'",
+    "exceptions": 27,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 116,
     "invalid_offers": 0,
-    "exceptions": 5,
-    "status": "crash",
-    "error": "KeyError: '09Sk@1'",
+    "exceptions": 27,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 116,
     "invalid_offers": 0,
-    "exceptions": 5,
-    "status": "crash",
-    "error": "KeyError: '09Sk@1'",
+    "exceptions": 27,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 192,
+    "contracts": 191,
     "invalid_offers": 0,
-    "exceptions": 35,
+    "exceptions": 27,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
@@ -3869,7 +3742,7 @@
     "invalid_offers": 0,
     "exceptions": 45,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2027": {
@@ -3878,7 +3751,7 @@
     "invalid_offers": 0,
     "exceptions": 45,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -3899,56 +3772,56 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 1,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 12,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 1,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 12,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 1,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 12,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 50,
     "invalid_offers": 0,
-    "exceptions": 1,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 12,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 78,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 12,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
+    "contracts": 77,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "exceptions": 12,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-adapted-agents-scml-master/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects",
     "adapted": true
    }
   },
@@ -3970,7 +3843,7 @@
    "oneshot:2021": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 452,
+    "invalid_offers": 298,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -3978,7 +3851,7 @@
    "oneshot:2023": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 451,
+    "invalid_offers": 288,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -3986,7 +3859,7 @@
    "oneshot:2024": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 451,
+    "invalid_offers": 288,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -3994,7 +3867,7 @@
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 50,
-    "invalid_offers": 448,
+    "invalid_offers": 283,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -4002,7 +3875,7 @@
    "std:2024": {
     "seeds": 2,
     "contracts": 78,
-    "invalid_offers": 586,
+    "invalid_offers": 327,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -4010,7 +3883,7 @@
    "std:2027": {
     "seeds": 2,
     "contracts": 77,
-    "invalid_offers": 587,
+    "invalid_offers": 329,
     "exceptions": 0,
     "status": "ok",
     "adapted": true
@@ -4033,56 +3906,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 119,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Sm@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 119,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Sm@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 119,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09Sm@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 120,
+    "contracts": 118,
     "invalid_offers": 0,
-    "exceptions": 6,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 21,
+    "contracts": 189,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08Sm@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 172,
+    "contracts": 170,
     "invalid_offers": 0,
-    "exceptions": 9,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -4103,56 +3970,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M55@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 125,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M55@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 125,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09M55@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 124,
+    "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 14,
+    "contracts": 160,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08M55@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 142,
+    "contracts": 140,
     "invalid_offers": 0,
-    "exceptions": 10,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -4173,56 +4034,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 10,
-    "invalid_offers": 64,
+    "contracts": 50,
+    "invalid_offers": 162,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 134,
+    "invalid_offers": 156,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
+    "contracts": 149,
+    "invalid_offers": 140,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -4243,56 +4098,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 20,
+    "contracts": 61,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 21,
+    "contracts": 62,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 21,
+    "contracts": 62,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 23,
+    "contracts": 64,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 149,
+    "contracts": 170,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 138,
+    "contracts": 146,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -4313,56 +4162,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 116,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 124,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 124,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 16,
+    "contracts": 162,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 170,
+    "contracts": 160,
     "invalid_offers": 0,
-    "exceptions": 12,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -4957,56 +4800,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 20,
+    "contracts": 61,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 21,
+    "contracts": 62,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 21,
+    "contracts": 62,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
-    "contracts": 23,
+    "contracts": 64,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 149,
+    "contracts": 170,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 138,
+    "contracts": 146,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "AssertionError: ",
+    "status": "ok",
     "adapted": true
    }
   },
@@ -5027,56 +4864,50 @@
    },
    "oneshot:2021": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 116,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2023": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 124,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2024": {
     "seeds": 2,
-    "contracts": 9,
+    "contracts": 124,
     "invalid_offers": 0,
-    "exceptions": 2,
-    "status": "crash",
-    "error": "KeyError: '09SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "oneshot:2027": {
     "seeds": 2,
     "contracts": 123,
     "invalid_offers": 0,
-    "exceptions": 8,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2024": {
     "seeds": 2,
-    "contracts": 16,
+    "contracts": 162,
     "invalid_offers": 0,
-    "exceptions": 3,
-    "status": "crash",
-    "error": "KeyError: '08SDH@1'",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    },
    "std:2027": {
     "seeds": 2,
-    "contracts": 170,
+    "contracts": 160,
     "invalid_offers": 0,
-    "exceptions": 12,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-scml2020-agents-in-std-worlds/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/proje",
+    "exceptions": 0,
+    "status": "ok",
     "adapted": true
    }
   },
@@ -8211,5 +8042,8 @@
     "status": "ok"
    }
   }
- }
+ },
+ "notes": [
+  "Cells marked adapted (SCML 2020-2023 standard agents in OneShot/Std worlds) were run with unreleased SCML master d808518 (after 0.9.0), which fixes SCML's SCML2020 adapter; the other cells with SCML 0.9.0."
+ ]
 }

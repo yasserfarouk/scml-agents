@@ -16,9 +16,11 @@ Unreleased
   still trips one of its own assertions in some worlds
 * The compatibility table also records SCML 2020-2023 standard agents in
   the 2024+ OneShot/Std worlds, which run them through SCML's
-  ``OneShotSCML2020Adapter`` (cells marked ``adapted``). With SCML 0.9.0 only
-  7-8 of the 43 run there, because of an SCML bug in agent-requested
-  negotiations (see ``FUTURE_AGENT_FIXES.md``)
+  ``OneShotSCML2020Adapter`` (cells marked ``adapted``). Those cells were
+  run with SCML master d808518, which fixes that adapter (SCML 0.9.0 crashes
+  most of them): 36 run under the 2027 Std rules and 35 under the 2027
+  OneShot rules, so ``compatible_with=2027`` lists 145 agents. Releasing
+  scml-agents with these cells needs an SCML release with the fix
 * Merchant and Agent30 (2020) run again: they read NegMAS 0.8's presorted
   ``AspirationNegotiator`` state, which ``scml_agents/_negmas08.py`` now
   recomputes exactly as NegMAS 0.8.9 did. MercuAgent (2020) runs again: its

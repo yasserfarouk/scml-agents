@@ -17,11 +17,8 @@ recorded in `scml_agents/compatibility.json` (rebuild with `python -m tests.comp
 ## SCML 2020-2023 standard agents in the 2024+ OneShot/Std worlds
 
 SCML's OneShot and Std worlds run `SCML2020Agent`s through its own `OneShotSCML2020Adapter`
-(recorded as `"adapted": true` in `compatibility.json`). With SCML 0.9.0 most of them fail on one
-SCML bug: when a partner rejects a negotiation the agent requested (all do in these worlds, which
-open the negotiations themselves), negmas returns a record without a mechanism and
-`SCMLBaseWorld._request_negotiation` asserts `result.mechanism is not None`. The fix (in SCML):
-`if not result or result.mechanism is None: return False`. With it, 32 of the 43 run under the 2027
-Std rules and 31 under the 2027 OneShot rules (2 seeds, 10 steps). Still failing then: MontyHall,
-UnicornAgent, BIUDODY, AgentProjectGC, MercuAgent, CharliesAgent(Collusion), Agent68, MyPaibiuAgent,
-YIYAgent, SkyAgent, Lobster.
+(cells marked `"adapted": true` in `compatibility.json`). SCML 0.9.0's adapter crashed most of
+them; SCML master (d808518, not yet released) fixes it, and the table's adapted cells were run
+with it: 36 of the agents then run under the 2027 Std rules and 35 under the 2027 OneShot rules.
+Still failing there (agent-side, not investigated): MontyHall, UnicornAgent, MercuAgent,
+AgentProjectGC, BIUDODY, CharliesAgent(Collusion), YIYAgent, SkyAgent, Lobster.
