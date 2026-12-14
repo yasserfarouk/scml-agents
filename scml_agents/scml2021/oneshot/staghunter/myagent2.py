@@ -1460,7 +1460,8 @@ class StagHunterV7(StagHunter):
 
         if len(self._prev_opp_price[negotiator_id]) <= 3:
             self._prev_self_price.append(offer[UNIT_PRICE])
-            return offer
+            # an outcome is a tuple: current negmas hashes offers (a list crashes the world)
+            return tuple(offer)
 
         offer[UNIT_PRICE] = int(
             self._prev_opp_price[negotiator_id][-3]
@@ -1469,7 +1470,7 @@ class StagHunterV7(StagHunter):
         )
 
         self._prev_self_price.append(offer[UNIT_PRICE])
-        return offer
+        return tuple(offer)
 
 
 def run(
