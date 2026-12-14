@@ -1,0 +1,6505 @@
+{
+ "generated": "2026-12-14",
+ "scml": "0.9.0",
+ "negmas": "0.18.0",
+ "python": "3.12.13",
+ "definition": "status ok: tested with >= 2 seeds, every run finished without an exception and the agent concluded at least one contract (invalid offers are allowed and counted)",
+ "worlds": {
+  "oneshot:2020": {
+   "world": "SCML2020OneShotWorld",
+   "years": [
+    2020
+   ]
+  },
+  "oneshot:2021": {
+   "world": "SCML2021OneShotWorld",
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  "oneshot:2023": {
+   "world": "SCML2023OneShotWorld",
+   "years": [
+    2023
+   ]
+  },
+  "oneshot:2024": {
+   "world": "SCML2024OneShotWorld",
+   "years": [
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "oneshot:2027": {
+   "world": "SCML2027OneShotWorld",
+   "years": [
+    2027
+   ]
+  },
+  "std:2024": {
+   "world": "SCML2024StdWorld",
+   "years": [
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "std:2027": {
+   "world": "SCML2027StdWorld",
+   "years": [
+    2027
+   ]
+  },
+  "scml2020:2020": {
+   "world": "SCML2020World",
+   "years": [
+    2020
+   ]
+  },
+  "scml2020:2021": {
+   "world": "SCML2021World",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ]
+  },
+  "scml2019:2019": {
+   "world": "SCML2019World",
+   "years": [
+    2019
+   ]
+  }
+ },
+ "agents": {
+  "scml_agents.scml2019.cheap_buyer.cheapbuyer.CheapBuyerFactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.fj2.FJ2FactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.iffm.InsuranceFraudFactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.monopoly.Monopoly": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.nvm.nmv_agent.NVMFactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.psfm.PenaltySabotageFactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.rapt_fm.RaptFactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2019.saha.SAHAFactoryManager": {
+   "scml2019:2019": {
+    "seeds": 0,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "not_tested",
+    "error": "the world is unusable with SCML's built-in agents alone: ValueError: Failed to find an invertor, a selector, or exreme outputs"
+   }
+  },
+  "scml_agents.scml2020.a_sengupta.Merchant": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 9,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "TypeError: ToughAspirationNegotiator.respond() got an unexpected keyword argument 'source'"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 6,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "TypeError: ToughAspirationNegotiator.respond() got an unexpected keyword argument 'source'"
+   }
+  },
+  "scml_agents.scml2020.agent0x111.ASMASH": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 53,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.bargent.BARGentCovid19": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 44,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 89,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.biu_th.THBiuAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 43,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.monty_hall.MontyHall": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 54,
+    "invalid_offers": 0,
+    "exceptions": 199,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 94,
+    "invalid_offers": 0,
+    "exceptions": 227,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   }
+  },
+  "scml_agents.scml2020.past_frauds.MhiranoAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 19,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "TypeError: MhiranoNegotiator.respond() got an unexpected keyword argument 'source'"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 46,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "TypeError: MhiranoNegotiator.respond() got an unexpected keyword argument 'source'"
+   }
+  },
+  "scml_agents.scml2020.team_10.UnicornAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 22,
+    "invalid_offers": 0,
+    "exceptions": 79,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 80,
+    "invalid_offers": 0,
+    "exceptions": 39,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   }
+  },
+  "scml_agents.scml2020.team_15.SteadyMgr": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 25,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 72,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_17.WhAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 49,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 34,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_18.MercuAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 16,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "ValueError: Cannot find outcomes to use for finding extremes"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 51,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "ValueError: Cannot find outcomes to use for finding extremes"
+   }
+  },
+  "scml_agents.scml2020.team_19.Ashgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 43,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_20.CrescentAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "no_contracts"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "no_contracts"
+   }
+  },
+  "scml_agents.scml2020.team_22.SavingAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 43,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_25.Agent30": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "AttributeError: 'MyAsp' object has no attribute 'ordered_outcomes'"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 34,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "AttributeError: 'MyAsp' object has no attribute 'ordered_outcomes'"
+   }
+  },
+  "scml_agents.scml2020.team_27.AgentProjectGC": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 53,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 93,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_29.BIUDODY": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 41,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_32.BeerAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 64,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 119,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_may.MMM": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 5,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 69,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.threadfield.GreedyFactoryManager2": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 24,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 60,
+    "invalid_offers": 0,
+    "exceptions": 30,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   }
+  },
+  "scml_agents.scml2021.oneshot.staghunter.StagHunterV7": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 114,
+    "invalid_offers": 63,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 129,
+    "invalid_offers": 97,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 24,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 24,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 246,
+    "invalid_offers": 33,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 27,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 223,
+    "invalid_offers": 112,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_50.Agent74": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 133,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 20,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 20,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 255,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 100,
+    "invalid_offers": 298,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 93,
+    "invalid_offers": 264,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_51.QlAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 59,
+    "invalid_offers": 160,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 68,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 113,
+    "invalid_offers": 10,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 113,
+    "invalid_offers": 10,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 102,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 129,
+    "invalid_offers": 79,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 128,
+    "invalid_offers": 8,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_54.TheSopranos78": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 274,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_55.Zilberan": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 93,
+    "invalid_offers": 276,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 267,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_61.BondAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 76,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 119,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 119,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 301,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 89,
+    "invalid_offers": 277,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_62.UcOneshotAgent3_4": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 124,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 121,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 174,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 178,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_72.Agent97": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 286,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 51,
+    "invalid_offers": 287,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 114,
+    "invalid_offers": 180,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 84,
+    "invalid_offers": 326,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 84,
+    "invalid_offers": 312,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_73.Gentle": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 13,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 284,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_86.Agent112": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 97,
+    "invalid_offers": 121,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 97,
+    "invalid_offers": 121,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 101,
+    "invalid_offers": 247,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 261,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_90.PDPSyncAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 162,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 165,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 317,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 292,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.oneshot.team_corleone.GoldfishParetoEmpiricalGodfatherAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 89,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 105,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 98,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 156,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 146,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.bossagent.CharliesAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 24,
+    "invalid_offers": 0,
+    "exceptions": 95,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 120,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.iyibiteam.IYIBIAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 33,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 25,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_41.SorceryAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 1,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 66,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_44.Agent68": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 58,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 99,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_45.StingyAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 41,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_46.SolidAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 43,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_49.E3BIUagent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 44,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 90,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_53.MyPaibiuAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 19,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 16,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_67.PolymorphicAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 47,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_78.YIYAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 3,
+    "status": "crash",
+    "error": "TypeError: 'NoneType' object does not support item assignment"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 4,
+    "status": "crash",
+    "error": "TypeError: 'NoneType' object does not support item assignment"
+   }
+  },
+  "scml_agents.scml2021.standard.team_82.PerryTheAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 52,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 99,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_91.BlueWolf": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 109,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_may.M4": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 16,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 75,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_mediocre.Mediocre": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 3,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "KeyError: '[-1] not in index'"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 32,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "KeyError: '[-1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1] not in index'"
+   }
+  },
+  "scml_agents.scml2021.standard.wabisabikoalas.ArtisanKangaroo": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 1,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 9,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.collusion.bossagent.CharliesAgentCollusion": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 22,
+    "invalid_offers": 0,
+    "exceptions": 20,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 110,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.collusion.team_may.M5Collusion": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 11,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 15,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_102.GentleS": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 117,
+    "invalid_offers": 86,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 122,
+    "invalid_offers": 60,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 3,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 3,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 163,
+    "invalid_offers": 47,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 151,
+    "invalid_offers": 45,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_103.MMMPersonalized": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 76,
+    "invalid_offers": 145,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 146,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 289,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 86,
+    "invalid_offers": 282,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 270,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_105.AdaptivePercentile": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 107,
+    "invalid_offers": 82,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 107,
+    "invalid_offers": 82,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 172,
+    "invalid_offers": 26,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 93,
+    "invalid_offers": 271,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 90,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_106.AdamAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 13,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 274,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_107.EVEAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 141,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 127,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 127,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 98,
+    "invalid_offers": 249,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 259,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_123.Neko": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 133,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 161,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 161,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 252,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 183,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_124.LearningAdaptiveAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 100,
+    "invalid_offers": 281,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 271,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_126.AgentSAS": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 13,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 274,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_131.AgentRM": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 74,
+    "invalid_offers": 212,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 75,
+    "invalid_offers": 238,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 38,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 38,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 82,
+    "invalid_offers": 326,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 346,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_134.PatientAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 132,
+    "invalid_offers": 71,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 131,
+    "invalid_offers": 81,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 154,
+    "invalid_offers": 78,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 154,
+    "invalid_offers": 78,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 185,
+    "invalid_offers": 7,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 65,
+    "invalid_offers": 200,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "KeyError: None"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 103,
+    "invalid_offers": 262,
+    "exceptions": 16,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/sao/negotiators/base.py\", line 261, in respond_\n    return self.respond(state=state, source=source)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_62.UcOneshotAgent3_4": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 124,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 121,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 174,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 178,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_94.AdaptiveQlAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 63,
+    "invalid_offers": 163,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 72,
+    "invalid_offers": 163,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 40,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 40,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 124,
+    "invalid_offers": 153,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 134,
+    "invalid_offers": 3,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.oneshot.team_96.Agent125": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 76,
+    "invalid_offers": 145,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 144,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 137,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 137,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 94,
+    "invalid_offers": 237,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 259,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.standard.bossagent.CharliesAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 22,
+    "invalid_offers": 0,
+    "exceptions": 20,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 114,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.standard.team_100.SkyAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 26,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 84,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.standard.team_137.Lobster": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "no_contracts"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 0,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "no_contracts"
+   }
+  },
+  "scml_agents.scml2022.standard.team_9.SalesAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 41,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 74,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.standard.team_99.SmartAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 55,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 112,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.standard.team_may.M5": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 12,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 12,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2022.standard.wabisabikoalas.ArtisanKangaroo": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 1,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 9,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.collusion.team_140.AgentVSC": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 67,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 106,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.collusion.team_150.AgentSDH": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 31,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_102.RLIndAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 134,
+    "invalid_offers": 9,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 134,
+    "invalid_offers": 10,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 128,
+    "invalid_offers": 13,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 133,
+    "invalid_offers": 7,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 135,
+    "invalid_offers": 2,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 118,
+    "invalid_offers": 12,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 126,
+    "invalid_offers": 11,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_123.AgentNeko23": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 191,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 205,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 256,
+    "invalid_offers": 7,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 227,
+    "invalid_offers": 11,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_126.AgentSAS": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 13,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 274,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_127.PHLA": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 122,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 13,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 95,
+    "invalid_offers": 274,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 266,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_134.MatchingAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 152,
+    "invalid_offers": 45,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 155,
+    "invalid_offers": 57,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 153,
+    "invalid_offers": 44,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 153,
+    "invalid_offers": 44,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 213,
+    "invalid_offers": 33,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 173,
+    "invalid_offers": 28,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 191,
+    "invalid_offers": 30,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_139.TwoOneFive": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 178,
+    "invalid_offers": 15,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 171,
+    "invalid_offers": 11,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 14,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 14,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 184,
+    "invalid_offers": 15,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 185,
+    "invalid_offers": 49,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 199,
+    "invalid_offers": 47,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_143.KanbeAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 171,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 176,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 191,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_144.CCAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 176,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 175,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 183,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 183,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 170,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 193,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_145.ForestAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 79,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 84,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 126,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 126,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 181,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 100,
+    "invalid_offers": 258,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 270,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_148.AgentVSCforOneShot": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 99,
+    "invalid_offers": 209,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 96,
+    "invalid_offers": 208,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 170,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 170,
+    "invalid_offers": 140,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 166,
+    "invalid_offers": 154,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 118,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 119,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_149.Shochan": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 145,
+    "invalid_offers": 11,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 144,
+    "invalid_offers": 9,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 159,
+    "invalid_offers": 16,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 159,
+    "invalid_offers": 16,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 173,
+    "invalid_offers": 8,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 181,
+    "invalid_offers": 88,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 178,
+    "invalid_offers": 51,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_151.NegoAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 134,
+    "invalid_offers": 74,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 133,
+    "invalid_offers": 77,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 76,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 76,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 165,
+    "invalid_offers": 53,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 65,
+    "invalid_offers": 200,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "KeyError: None"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 103,
+    "invalid_offers": 262,
+    "exceptions": 16,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/sao/negotiators/base.py\", line 261, in respond_\n    return self.respond(state=state, source=source)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+   }
+  },
+  "scml_agents.scml2023.oneshot.team_poli_usp.QuantityOrientedAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 192,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 185,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 191,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 210,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.standard.team_140.AgentVSC": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 64,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 105,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2023.standard.team_150.AgentSDH": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 33,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 87,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.coyoteteam.Group2": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 61,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 154,
+    "invalid_offers": 47,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 148,
+    "invalid_offers": 60,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 148,
+    "invalid_offers": 60,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 182,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 61,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 175,
+    "invalid_offers": 69,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.ozug4.PeakPact": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 215,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 214,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 251,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 149,
+    "invalid_offers": 57,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 182,
+    "invalid_offers": 23,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_144.CPDistAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 215,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 163,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 171,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_164.RTAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 172,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 174,
+    "invalid_offers": 0,
+    "exceptions": 45,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/sao/negotiators/base.py\", line 135, in propose_\n    self.__my_last_proposal = self.propose(\n                              ^^^^^^^^^^^^^\nTypeError: RT"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_171.DistRedistAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 194,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 218,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 279,
+    "invalid_offers": 8,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 281,
+    "invalid_offers": 3,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_172.FairT4T": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 126,
+    "invalid_offers": 55,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 130,
+    "invalid_offers": 34,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 155,
+    "invalid_offers": 57,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 157,
+    "invalid_offers": 58,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 20,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 143,
+    "invalid_offers": 159,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 128,
+    "invalid_offers": 181,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_193.MatchingPennies": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 82,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 77,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 204,
+    "invalid_offers": 87,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 207,
+    "invalid_offers": 85,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 215,
+    "invalid_offers": 76,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 250,
+    "invalid_offers": 57,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 232,
+    "invalid_offers": 93,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_abc.SuzukaAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 163,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 168,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 166,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 166,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 7,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 245,
+    "invalid_offers": 11,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.team_miyajima_oneshot.CautiousOneShotAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 234,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 229,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 239,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 253,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 184,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 196,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.oneshot.teamyuzuru.EpsilonGreedyAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 211,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 223,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 218,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 207,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 256,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 246,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.coyoteteam.Group2": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 61,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 154,
+    "invalid_offers": 47,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 148,
+    "invalid_offers": 60,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 148,
+    "invalid_offers": 60,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 182,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 58,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 168,
+    "invalid_offers": 96,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.team_178.AX": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 162,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 162,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 162,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 162,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 162,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 40,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 193,
+    "invalid_offers": 43,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.team_181.DogAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 180,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 180,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 180,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 180,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 174,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 91,
+    "invalid_offers": 332,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 92,
+    "invalid_offers": 326,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.team_193.MatchingPennies": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 84,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 204,
+    "invalid_offers": 71,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 210,
+    "invalid_offers": 76,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 210,
+    "invalid_offers": 79,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 215,
+    "invalid_offers": 76,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 251,
+    "invalid_offers": 58,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 240,
+    "invalid_offers": 87,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.team_atsunaga.S5s": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 110,
+    "invalid_offers": 172,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 97,
+    "invalid_offers": 185,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 141,
+    "invalid_offers": 149,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 141,
+    "invalid_offers": 149,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 146,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 142,
+    "invalid_offers": 152,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 122,
+    "invalid_offers": 206,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.team_miyajima_std.CautiousStdAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 224,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 255,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 199,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.team_penguin.PenguinAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 117,
+    "invalid_offers": 197,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 110,
+    "invalid_offers": 195,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 155,
+    "invalid_offers": 117,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 157,
+    "invalid_offers": 120,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 167,
+    "invalid_offers": 111,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 222,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 216,
+    "invalid_offers": 59,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2024.standard.teamyuzuru.QuickDecisionAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 209,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 211,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 254,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 245,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.mat.MATAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 210,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 199,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 237,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 236,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 245,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.takafam.Rchan": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 232,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 227,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 234,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 29,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 25,
+    "invalid_offers": 17,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "IndexError: list index out of range"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 87,
+    "exceptions": 94,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  "
+   }
+  },
+  "scml_agents.scml2025.oneshot.team_276.LitaAgentYR": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 105,
+    "invalid_offers": 164,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 101,
+    "invalid_offers": 169,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 15,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 15,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 2,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 140,
+    "invalid_offers": 72,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 144,
+    "invalid_offers": 70,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.team_283.AnalysisAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 233,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 230,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 240,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 240,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 271,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 293,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 287,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.team_284.AlmostEqualAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 233,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 230,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 237,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.team_293.PPOAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 227,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 231,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 236,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 239,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 192,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.team_star_up.HoriYamaAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 172,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 196,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 191,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 209,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 192,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 216,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.team_ukku.DistRedistAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 199,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 1,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 218,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 279,
+    "invalid_offers": 9,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 287,
+    "invalid_offers": 3,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.oneshot.teamyuzuru.CostAverseAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 210,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 8,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "OverflowError: cannot convert float infinity to integer"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 0,
+    "exceptions": 89,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  "
+   }
+  },
+  "scml_agents.scml2025.standard.team_253.XenoSotaAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 21,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 182,
+    "invalid_offers": 21,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 220,
+    "invalid_offers": 21,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 220,
+    "invalid_offers": 21,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 252,
+    "invalid_offers": 14,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 237,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.standard.team_254.UltraSuperMiracleSoraFinalAgentZ": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 52,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 52,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 56,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 56,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 56,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 124,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 122,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.standard.team_255.PonponAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 75,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 93,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 76,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 76,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 74,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 122,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 127,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.standard.team_268.KATSUDONAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 97,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 89,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 112,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 112,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 90,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 117,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.standard.team_276.LitaAgentYR": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 105,
+    "invalid_offers": 164,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 101,
+    "invalid_offers": 169,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 15,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 15,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 2,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 140,
+    "invalid_offers": 72,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 144,
+    "invalid_offers": 70,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.standard.team_280.PriceTrendStdAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 224,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 255,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2025.standard.team_atsunaga.AS0": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 154,
+    "invalid_offers": 142,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 163,
+    "invalid_offers": 139,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 137,
+    "invalid_offers": 159,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 135,
+    "invalid_offers": 157,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 163,
+    "invalid_offers": 129,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 241,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 4,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21022.efr_dist.agent.EFRDistOneShotAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 223,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 215,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 174,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 187,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21041.penalty_avoid.penalty_avoid_agent.PenaltyAvoidAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 46,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 46,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 47,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 47,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 31,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 236,
+    "invalid_offers": 78,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 214,
+    "invalid_offers": 91,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21056.steadysyncagent.agent.SteadySyncAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 171,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 177,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 209,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 209,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 254,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 185,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21089.strategy.AssariAsari": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 229,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 223,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 230,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 230,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 250,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21095.isobeagent.IsobeAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 181,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 165,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 212,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 241,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 182,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 179,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21155.time_weighted_agent2.TimeWeightedAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 220,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 216,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 217,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 232,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 249,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21196.yamashitaagent.YamashitaAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 203,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 199,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 209,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 218,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 245,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 245,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21244.agent03.core.agent.Agent03Agent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 183,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 213,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 213,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 231,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 215,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21484.latice_oneshot_agent.LatticeOneShotAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 221,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 227,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 238,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 236,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 257,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 223,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 216,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21562.group3.Group3": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 125,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 127,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 157,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 157,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 171,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 169,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 179,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21619.supvelikos.Supvelikos": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 205,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 205,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 210,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 195,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21637.bayesian_agent.BayesianAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 196,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 193,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21707.skri.SKRI": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 238,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 239,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 238,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 247,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 193,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21798.hi.oneshot.Oneshot": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 242,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 238,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 231,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 231,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 246,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 183,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21799.ysi.Ysi": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 207,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 209,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 203,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 207,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 88,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 172,
+    "invalid_offers": 96,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21804.oneshot_agent.entry.OneshotOmegaNegotiator": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 192,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 236,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 223,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 213,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.oneshot.team_21813.sbdoneshot_agent.SBDOneShot": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 219,
+    "invalid_offers": 35,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 34,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 34,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 243,
+    "invalid_offers": 29,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 25,
+    "invalid_offers": 17,
+    "exceptions": 0,
+    "status": "crash",
+    "error": "IndexError: list index out of range"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 174,
+    "invalid_offers": 81,
+    "exceptions": 112,
+    "status": "exception",
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-agent-compatibility-table/.venv/lib/python3.12/site-packages/negmas/sao/mechanism.py\", line 701, in _call_negotiator\n    else TimeoutCaller.run(fun, timeout=timeout)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  "
+   }
+  },
+  "scml_agents.scml2026.standard.team_20941.okagent.OkAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 94,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 93,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 116,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 116,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 160,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 122,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 104,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_20964.balanced_greedy.balanced_greedy_std_agent.BalancedGreedyStdAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 298,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 81,
+    "invalid_offers": 353,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 80,
+    "invalid_offers": 363,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21021.arion_strategists.arion_agent.ArionAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 100,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 94,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 132,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 126,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 183,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 181,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 198,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21084.emsel.EmSel": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 208,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 206,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 234,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 234,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 237,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 364,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 373,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21127.strategy.ShimijimiShijimi": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 172,
+    "invalid_offers": 118,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 168,
+    "invalid_offers": 115,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 186,
+    "invalid_offers": 106,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 190,
+    "invalid_offers": 107,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 188,
+    "invalid_offers": 105,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 240,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 240,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21165.age_age_agent.age_age_agent.AgeAgeAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 131,
+    "invalid_offers": 38,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 123,
+    "invalid_offers": 56,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 177,
+    "invalid_offers": 49,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 177,
+    "invalid_offers": 49,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 54,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 224,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 196,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21195.agent01std.core.agent.Agent01StdAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 189,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 197,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 240,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 234,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21201.gs3_4_submit.GS3": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 121,
+    "invalid_offers": 78,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 128,
+    "invalid_offers": 84,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 161,
+    "invalid_offers": 81,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 150,
+    "invalid_offers": 81,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 152,
+    "invalid_offers": 80,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 213,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21282.taka_link_agent.TakaLinkAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 66,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 65,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 110,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 110,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 111,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 170,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 158,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21303.cow.COW": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 110,
+    "invalid_offers": 218,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 108,
+    "invalid_offers": 217,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 107,
+    "invalid_offers": 216,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 108,
+    "invalid_offers": 217,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 222,
+    "invalid_offers": 78,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 133,
+    "invalid_offers": 290,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 130,
+    "invalid_offers": 282,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21313.sugai_agent.sugai_agent.SugaiAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 58,
+    "invalid_offers": 284,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 296,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 296,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 235,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 88,
+    "invalid_offers": 340,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 83,
+    "invalid_offers": 350,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21559.group4.Group4": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 297,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 50,
+    "invalid_offers": 298,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 54,
+    "invalid_offers": 286,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 54,
+    "invalid_offers": 286,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 114,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 78,
+    "invalid_offers": 358,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 77,
+    "invalid_offers": 366,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21650.sbd_agent.SBD": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 160,
+    "invalid_offers": 150,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 169,
+    "invalid_offers": 136,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 169,
+    "invalid_offers": 139,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 166,
+    "invalid_offers": 141,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 180,
+    "invalid_offers": 128,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 248,
+    "invalid_offers": 17,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 234,
+    "invalid_offers": 25,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21653.horizon_aware_agent.HorizonAwareAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 156,
+    "invalid_offers": 3,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 150,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 162,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 162,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 171,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 24,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 191,
+    "invalid_offers": 104,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21683.agent_v2.SuperimagentZ": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 138,
+    "invalid_offers": 150,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 137,
+    "invalid_offers": 166,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 127,
+    "invalid_offers": 159,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 127,
+    "invalid_offers": 156,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 161,
+    "invalid_offers": 128,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 249,
+    "invalid_offers": 16,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 243,
+    "invalid_offers": 24,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21695.rohn.Rohn": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 200,
+    "invalid_offers": 85,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 201,
+    "invalid_offers": 92,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 227,
+    "invalid_offers": 85,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 231,
+    "invalid_offers": 78,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 268,
+    "invalid_offers": 41,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 248,
+    "invalid_offers": 23,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 269,
+    "invalid_offers": 26,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21747.kotaagent.kotaagent.KotaAgent": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 184,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 158,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 250,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 250,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 259,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 202,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 213,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21800.hi.std.Std": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 241,
+    "invalid_offers": 40,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 225,
+    "invalid_offers": 39,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 41,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 226,
+    "invalid_offers": 39,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 232,
+    "invalid_offers": 39,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 262,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 252,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_21803.std_agent.entry.StdOmegaNegotiator": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 238,
+    "invalid_offers": 67,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 236,
+    "invalid_offers": 70,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 241,
+    "invalid_offers": 74,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 241,
+    "invalid_offers": 74,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 266,
+    "invalid_offers": 46,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 287,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 286,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2026.standard.team_22272.supmerkos_v3.SupmerkosV3": {
+   "oneshot:2020": {
+    "seeds": 2,
+    "contracts": 123,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2021": {
+    "seeds": 2,
+    "contracts": 136,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2023": {
+    "seeds": 2,
+    "contracts": 101,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2024": {
+    "seeds": 2,
+    "contracts": 101,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "oneshot:2027": {
+    "seeds": 2,
+    "contracts": 129,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2024": {
+    "seeds": 2,
+    "contracts": 229,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "std:2027": {
+    "seeds": 2,
+    "contracts": 228,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  }
+ }
+}

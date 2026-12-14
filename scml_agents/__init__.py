@@ -13,7 +13,12 @@ from typing import TYPE_CHECKING
 
 # Only import get_agents and FAILING_AGENTS - these are lightweight
 from ._rand import register as _register_seeder
-from .agents import FAILING_AGENTS, get_agents
+from .agents import (
+    FAILING_AGENTS,
+    compatibility_table,
+    compatible_agents,
+    get_agents,
+)
 
 # Seed torch whenever NEGMAS_RAND_SEED asks for a seed (a no-op otherwise)
 _register_seeder()
@@ -24,6 +29,8 @@ __all__ = [
     "__version__",
     "get_agents",
     "FAILING_AGENTS",
+    "compatible_agents",
+    "compatibility_table",
     "scml2019",
     "scml2020",
     "scml2021",

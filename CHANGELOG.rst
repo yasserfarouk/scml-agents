@@ -8,6 +8,13 @@ Unreleased
   times without changing any of its decisions (same offers, contracts and
   scores for fixed seeds), and removing it from ``FAILING_AGENTS``: its 2021
   tests now take under a minute
+* ``get_agents(..., compatible_with=year, compatible_game=...)`` returns only
+  the agents, of any year and track, that run in a world of that year with
+  the installed SCML and NegMAS (e.g. every agent usable in SCML 2027), and
+  ``compatible_agents``/``compatibility_table`` expose the data. It comes from
+  ``scml_agents/compatibility.json``, which ``tests/compat_table.py`` builds by
+  running every agent in each SCML world rule group (one run covers years
+  with identical rules, e.g. 2024-2026) and which records the versions used
 
 0.6.0 (2026.12.14)
 -------------------
