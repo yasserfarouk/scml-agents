@@ -1,9 +1,10 @@
 Changelog
 =========
 
-Unreleased
-----------
+0.6.0 (2026.12.14)
+-------------------
 
+* Requiring NegMAS 0.18.0 and SCML 0.9.0 (the SCML 2027 release)
 * Letting Shochan (2023 oneshot) run when the price issue has a single value
   (the single-price rule planned for SCML 2027)
 * Fixing QlAgent (2021 oneshot) and AdaptiveQlAgent (2022 oneshot), which read
@@ -20,6 +21,8 @@ Unreleased
 * Fixing LatticeOneShotAgent (2026 oneshot), which unpacked a None current
   offer (a started negotiation without a standing offer, common under the
   SCML 2027 rules)
+* Fixing StagHunterV7 (2021 oneshot), which proposed lists; NegMAS 0.18
+  hashes offers, so a list stopped the whole world
 * Removing OkAgent (2026 standard) from ``FAILING_AGENTS``: it runs under the
   current NegMAS and SCML
 * Adding a compatibility harness (``python -m tests.compat_harness``) that runs
