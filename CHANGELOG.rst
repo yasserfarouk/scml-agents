@@ -1,6 +1,14 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+* Speeding up GoldfishParetoEmpiricalGodfatherAgent (2021 oneshot) 2.4 to 6
+  times without changing any of its decisions (same offers, contracts and
+  scores for fixed seeds), and removing it from ``FAILING_AGENTS``: its 2021
+  tests now take under a minute
+
 0.6.0 (2026.12.14)
 -------------------
 

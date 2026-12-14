@@ -52,13 +52,16 @@ class NashCalcGodfather:
         for o in self.ufun.outcome_space.outcome_set():
             p = o.price
             q = o.quantity
-            own_util, opp_util = self.calc_utility(q, p)
+            # the utilities computed above (calc_utility is a pure lookup), and stop at the first
+            # dominating outcome: the same frontier, without recomputing or rescanning
+            own_util, opp_util = utils[(p, q)]
             pareto = True
             for combo in utils.values():
                 a = combo[0]
                 b = combo[1]
                 if (a >= own_util and b > opp_util) or (a > own_util and b >= opp_util):
                     pareto = False
+                    break
             if pareto:
                 pareto_frontier.append([q, p, own_util, opp_util])
 

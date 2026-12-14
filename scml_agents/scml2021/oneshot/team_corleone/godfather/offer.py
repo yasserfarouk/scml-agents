@@ -32,4 +32,13 @@ class Offer:
         return None
 
     def __hash__(self):
-        return hash(repr(self))
+        # same value as hash(repr(self)) (set orders, and so decisions, stay identical), but
+        # computed once per (price, quantity): building the repr dominated the agent's run time
+        key = (self.price, self.quantity, type(self.price), type(self.quantity))
+        h = _HASHES.get(key)
+        if h is None:
+            h = _HASHES[key] = hash(repr(self))
+        return h
+
+
+_HASHES: dict = {}

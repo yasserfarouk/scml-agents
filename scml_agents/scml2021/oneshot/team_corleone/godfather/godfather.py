@@ -471,6 +471,30 @@ class GodfatherAgent(OneShotSyncAgent):
         ]
         ufun_calc.set_persistent_offers(offers_not_j)
 
+        # the utilities depend only on the (sorted) other offers, the outcomes and ufun_calc, which
+        # are fixed within one _est_bilat_ufun call: reuse them when a sample repeats (same values,
+        # added in the same order)
+        if not self.enable_safety_checks:
+            cache = ufun_calc.__dict__.setdefault("_utils_by_other_offers", {})
+            key = (id(possible_outcomes_j_xx), tuple(ufun_calc.persistent_offers))
+            utils = cache.get(key)
+            if utils is None:
+                utils = cache[key] = [
+                    ufun_calc.ufun_from_offer(
+                        o.to_negmas(self.awi.current_step)
+                        if isinstance(o, Offer)
+                        else None
+                    )
+                    for o in possible_outcomes_j_xx
+                ]
+            if self.ufun.current_balance < 0:
+                warnings.warn(
+                    "We are going bankrupt; util calculation not guaranteed to be accurate"
+                )
+            for outcome_j_xx, util in zip(possible_outcomes_j_xx, utils):
+                util_table[outcome_j_xx] += util
+            return
+
         for outcome_j_xx in possible_outcomes_j_xx:
             offer_j = (
                 outcome_j_xx.to_negmas(self.awi.current_step)
