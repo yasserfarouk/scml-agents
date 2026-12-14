@@ -28,6 +28,8 @@ from negmas import (
 from negmas.common import PreferencesChange, PreferencesChangeType
 from negmas.helpers import get_class
 from negmas.outcomes.base_issue import make_issue
+
+from scml_agents._negmas08 import Negmas08Presorting
 from scml.scml2020 import (
     SCML2020Agent,
 )
@@ -49,7 +51,7 @@ PRICE = 2
 row_list = []
 
 
-class ToughAspirationNegotiator(AspirationNegotiator):
+class ToughAspirationNegotiator(Negmas08Presorting, AspirationNegotiator):
     def __init__(
         self,
         brother=False,
@@ -67,7 +69,8 @@ class ToughAspirationNegotiator(AspirationNegotiator):
         self.all_money = all_money
         self.exec_time = exec_time
 
-    def respond(self, state):
+    # source/dest: passed by current negmas, not used here
+    def respond(self, state, source=None):
         offer = state.current_offer
         if offer is None:
             return ResponseType.REJECT_OFFER
@@ -96,7 +99,7 @@ class ToughAspirationNegotiator(AspirationNegotiator):
             return ResponseType.END_NEGOTIATION
         return ResponseType.REJECT_OFFER
 
-    def propose(self, state):
+    def propose(self, state, dest=None):
         if self.behave == "suicidal":
             return (1, self.exec_time, self.all_money)
         if self.behave == "help_me":

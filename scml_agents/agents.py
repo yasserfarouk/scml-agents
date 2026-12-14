@@ -471,8 +471,7 @@ def _agent(year: int, track: str, team: str) -> str:
 
 # Hardcoded FAILING_AGENTS to avoid imports
 FAILING_AGENTS: dict[str, str] = {
-    "scml_agents.scml2021.standard.team_78.YIYAgent": "Needs scikit-learn<=1.3.* and is tested on python 3.10 only",
-    "scml_agents.scml2021.standard.team_mediocre.Mediocre": "Internal lookup KeyError under current pandas/numpy (uninitialised -1 state not in index)",
+    "scml_agents.scml2021.standard.team_78.YIYAgent": "Its random-forest models were pickled with scikit-learn 0.22 and do not load with scikit-learn >= 1.3 (tree node format changed)",
 }
 
 

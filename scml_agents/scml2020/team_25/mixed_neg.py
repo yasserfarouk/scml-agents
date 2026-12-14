@@ -8,6 +8,8 @@ from negmas import (
 from negmas.common import PreferencesChange, PreferencesChangeType
 from negmas.sao import SAOResponse
 from negmas.sao.negotiators.controlled import ControlledSAONegotiator
+
+from scml_agents._negmas08 import Negmas08Presorting
 from scml.scml2020 import (
     QUANTITY,
     TIME,
@@ -202,7 +204,7 @@ class ProtectedSyncController(SyncController):
         pass
 
 
-class MyAsp(AspirationNegotiator):
+class MyAsp(Negmas08Presorting, AspirationNegotiator):
     def __init__(self, *args, **kwargs):
         self.manager = kwargs["MyManager"]
         del kwargs["MyManager"]
@@ -251,7 +253,8 @@ class MyAsp(AspirationNegotiator):
         else:
             return offer[2] <= ok_price
 
-    def respond(self, state):
+    # source/dest: passed by current negmas, not used here
+    def respond(self, state, source=None):
         offer = state.current_offer
         if offer is None:
             return ResponseType.REJECT_OFFER
@@ -285,7 +288,7 @@ class MyAsp(AspirationNegotiator):
         else:
             return None
 
-    def propose(self, state):
+    def propose(self, state, dest=None):
         if self.ufun_max is None or self.ufun_min is None:
             self.on_preferences_changed(
                 [PreferencesChange(PreferencesChangeType.General)]

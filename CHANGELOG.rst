@@ -14,6 +14,12 @@ Unreleased
   offers returned as tuples. MhiranoAgent (2020) gets the same kind of fixes
   (``source``/``dest`` arguments, attribute access in a log message) but
   still trips one of its own assertions in some worlds
+* Merchant and Agent30 (2020) run again: they read NegMAS 0.8's presorted
+  ``AspirationNegotiator`` state, which ``scml_agents/_negmas08.py`` now
+  recomputes exactly as NegMAS 0.8.9 did. Mediocre (2021) runs again (pandas
+  dtype change, contracts concluded after their delivery step, a missing
+  zero-weight guard) and leaves ``FAILING_AGENTS``. Larger fixes are listed
+  in ``FUTURE_AGENT_FIXES.md``
 * ``get_agents(..., compatible_with=year, compatible_game=...)`` returns only
   the agents, of any year and track, that run in a world of that year with
   the installed SCML and NegMAS (e.g. every agent usable in SCML 2027), and

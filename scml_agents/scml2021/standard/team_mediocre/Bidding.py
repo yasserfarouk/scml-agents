@@ -522,13 +522,19 @@ class BuyBidding:
             good_bids = offer_set
 
         if not isinstance(good_bids, pd.Series):
-            subset_good_bids = good_bids.loc[
-                random.choices(
-                    good_bids["bid"].values,
-                    weights=good_bids["utility"],
-                    k=min(len(good_bids), 5),
-                )
-            ]
+            # the same guard as the selling side: if no bid has a positive utility, choose uniformly
+            if good_bids["utility"].sum() <= 0:
+                subset_good_bids = good_bids.loc[
+                    random.choices(good_bids["bid"].values, k=min(len(good_bids), 5))
+                ]
+            else:
+                subset_good_bids = good_bids.loc[
+                    random.choices(
+                        good_bids["bid"].values,
+                        weights=good_bids["utility"],
+                        k=min(len(good_bids), 5),
+                    )
+                ]
             subset_good_bids.sort_values("utility", ascending=False, inplace=True)
             bid = subset_good_bids.iloc[
                 max(0, int(len(subset_good_bids) * nego_relative_time) - 1)

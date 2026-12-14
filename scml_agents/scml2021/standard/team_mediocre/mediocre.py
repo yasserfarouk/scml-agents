@@ -905,6 +905,14 @@ class Mediocre(SCML2020Agent, ProductionStrategy, TradingStrategy, NegotiationMa
         else:
             volume_to_buy = total_production_capacity
 
+        # current worlds can conclude a negotiation a step late, for a delivery step that has passed:
+        # such a contract cannot be honoured (and its delivery delay makes the utilities complex), so
+        # it is left unsigned like the other contracts this agent filters by delivery time
+        if suppliers.shape[0] > 0:
+            suppliers = suppliers[suppliers.time >= self.awi.current_step]
+        if consumers.shape[0] > 0:
+            consumers = consumers[consumers.time >= self.awi.current_step]
+
         if suppliers.shape[0] > 0:
             selected_sup_contracts = pd.DataFrame(
                 {
@@ -1108,6 +1116,9 @@ class Mediocre(SCML2020Agent, ProductionStrategy, TradingStrategy, NegotiationMa
             ],
         )
         self.past_contracts = pd.concat((self.past_contracts, new_contracts))
+        # older pandas ignored the empty initial frame here and kept is_sell boolean; current pandas
+        # makes it an object column, on which ~ gives -1/-2 instead of a boolean mask
+        self.past_contracts["is_sell"] = self.past_contracts["is_sell"].astype(bool)
         self.past_contracts.set_index(["partner", "cid"], inplace=True)
 
     def contract_utility(self, contract):

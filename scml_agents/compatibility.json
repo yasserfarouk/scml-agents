@@ -161,32 +161,30 @@
   "scml_agents.scml2020.a_sengupta.Merchant": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 9,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "crash",
-    "error": "TypeError: ToughAspirationNegotiator.respond() got an unexpected keyword argument 'source'"
-   },
-   "scml2020:2021": {
-    "seeds": 2,
-    "contracts": 6,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "crash",
-    "error": "TypeError: ToughAspirationNegotiator.respond() got an unexpected keyword argument 'source'"
-   }
-  },
-  "scml_agents.scml2020.agent0x111.ASMASH": {
-   "scml2020:2020": {
-    "seeds": 2,
-    "contracts": 53,
+    "contracts": 35,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 95,
+    "contracts": 14,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.agent0x111.ASMASH": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 54,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 96,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -202,7 +200,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 91,
+    "contracts": 90,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -211,14 +209,14 @@
   "scml_agents.scml2020.biu_th.THBiuAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 43,
+    "contracts": 44,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 92,
+    "contracts": 91,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -229,23 +227,23 @@
     "seeds": 2,
     "contracts": 54,
     "invalid_offers": 0,
-    "exceptions": 195,
+    "exceptions": 199,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-fix-scml2020-agents/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/scml-a"
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-update-old-agents-negmas-api/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projec"
    },
    "scml2020:2021": {
     "seeds": 2,
     "contracts": 94,
     "invalid_offers": 0,
-    "exceptions": 227,
+    "exceptions": 226,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-fix-scml2020-agents/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/scml-a"
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-update-old-agents-negmas-api/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projec"
    }
   },
   "scml_agents.scml2020.past_frauds.MhiranoAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 39,
+    "contracts": 46,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
@@ -270,7 +268,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 83,
+    "contracts": 84,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -295,14 +293,14 @@
   "scml_agents.scml2020.team_17.WhAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 51,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 34,
+    "contracts": 33,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -319,7 +317,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 51,
+    "contracts": 50,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
@@ -329,7 +327,7 @@
   "scml_agents.scml2020.team_19.Ashgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 42,
+    "contracts": 43,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -368,7 +366,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 91,
+    "contracts": 90,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -377,32 +375,30 @@
   "scml_agents.scml2020.team_25.Agent30": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 0,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "crash",
-    "error": "AttributeError: 'MyAsp' object has no attribute 'ordered_outcomes'"
-   },
-   "scml2020:2021": {
-    "seeds": 2,
-    "contracts": 29,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "crash",
-    "error": "AttributeError: 'MyAsp' object has no attribute 'ordered_outcomes'"
-   }
-  },
-  "scml_agents.scml2020.team_27.AgentProjectGC": {
-   "scml2020:2020": {
-    "seeds": 2,
-    "contracts": 54,
+    "contracts": 18,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 96,
+    "contracts": 43,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2020.team_27.AgentProjectGC": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 57,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 93,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -418,7 +414,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 88,
+    "contracts": 90,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -427,14 +423,14 @@
   "scml_agents.scml2020.team_32.BeerAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 62,
+    "contracts": 64,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 118,
+    "contracts": 119,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -443,14 +439,14 @@
   "scml_agents.scml2020.team_may.MMM": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 4,
+    "contracts": 0,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "ok"
+    "status": "no_contracts"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 68,
+    "contracts": 72,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -459,7 +455,7 @@
   "scml_agents.scml2020.threadfield.GreedyFactoryManager2": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 85,
+    "contracts": 87,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1089,13 +1085,13 @@
     "seeds": 2,
     "contracts": 24,
     "invalid_offers": 0,
-    "exceptions": 93,
+    "exceptions": 95,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-fix-scml2020-agents/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/scml-a"
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-update-old-agents-negmas-api/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projec"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 116,
+    "contracts": 125,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1111,7 +1107,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 28,
+    "contracts": 26,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1136,14 +1132,14 @@
   "scml_agents.scml2021.standard.team_44.Agent68": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 57,
+    "contracts": 58,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 101,
+    "contracts": 97,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1152,7 +1148,23 @@
   "scml_agents.scml2021.standard.team_45.StingyAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 41,
+    "contracts": 42,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 87,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
+   }
+  },
+  "scml_agents.scml2021.standard.team_46.SolidAgent": {
+   "scml2020:2020": {
+    "seeds": 2,
+    "contracts": 42,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1165,26 +1177,10 @@
     "status": "ok"
    }
   },
-  "scml_agents.scml2021.standard.team_46.SolidAgent": {
-   "scml2020:2020": {
-    "seeds": 2,
-    "contracts": 41,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "ok"
-   },
-   "scml2020:2021": {
-    "seeds": 2,
-    "contracts": 89,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "ok"
-   }
-  },
   "scml_agents.scml2021.standard.team_49.E3BIUagent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 45,
+    "contracts": 44,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1216,7 +1212,7 @@
   "scml_agents.scml2021.standard.team_67.PolymorphicAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 45,
+    "contracts": 44,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1250,7 +1246,7 @@
   "scml_agents.scml2021.standard.team_82.PerryTheAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 51,
+    "contracts": 52,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1266,14 +1262,14 @@
   "scml_agents.scml2021.standard.team_91.BlueWolf": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 76,
+    "contracts": 73,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 112,
+    "contracts": 111,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1282,7 +1278,7 @@
   "scml_agents.scml2021.standard.team_may.M4": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 22,
+    "contracts": 17,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1298,19 +1294,17 @@
   "scml_agents.scml2021.standard.team_mediocre.Mediocre": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 3,
-    "invalid_offers": 0,
-    "exceptions": 0,
-    "status": "crash",
-    "error": "KeyError: '[-1] not in index'"
-   },
-   "scml2020:2021": {
-    "seeds": 2,
     "contracts": 32,
     "invalid_offers": 0,
     "exceptions": 0,
-    "status": "crash",
-    "error": "KeyError: '[-1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1] not in index'"
+    "status": "ok"
+   },
+   "scml2020:2021": {
+    "seeds": 2,
+    "contracts": 68,
+    "invalid_offers": 0,
+    "exceptions": 0,
+    "status": "ok"
    }
   },
   "scml_agents.scml2021.standard.wabisabikoalas.ArtisanKangaroo": {
@@ -1323,7 +1317,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 11,
+    "contracts": 9,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1332,15 +1326,15 @@
   "scml_agents.scml2022.collusion.bossagent.CharliesAgentCollusion": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 20,
+    "contracts": 22,
     "invalid_offers": 0,
-    "exceptions": 21,
+    "exceptions": 20,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-fix-scml2020-agents/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/scml-a"
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-update-old-agents-negmas-api/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projec"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 110,
+    "contracts": 114,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -1349,14 +1343,14 @@
   "scml_agents.scml2022.collusion.team_may.M5Collusion": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 15,
+    "contracts": 14,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 12,
+    "contracts": 13,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2030,15 +2024,15 @@
   "scml_agents.scml2022.standard.bossagent.CharliesAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 20,
+    "contracts": 22,
     "invalid_offers": 0,
-    "exceptions": 19,
+    "exceptions": 20,
     "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-fix-scml2020-agents/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projects/scml-a"
+    "error": "Traceback (most recent call last):\n  File \"/Users/yasser/code/projects/scml-agents-update-old-agents-negmas-api/.venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1195, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yasser/code/projec"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 110,
+    "contracts": 112,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2047,7 +2041,7 @@
   "scml_agents.scml2022.standard.team_100.SkyAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 27,
+    "contracts": 26,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2079,7 +2073,7 @@
   "scml_agents.scml2022.standard.team_9.SalesAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 42,
+    "contracts": 41,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2095,7 +2089,7 @@
   "scml_agents.scml2022.standard.team_99.SmartAgent": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 53,
+    "contracts": 54,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2118,7 +2112,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 13,
+    "contracts": 17,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2134,7 +2128,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 10,
+    "contracts": 9,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2143,14 +2137,14 @@
   "scml_agents.scml2023.collusion.team_140.AgentVSC": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 65,
+    "contracts": 64,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 103,
+    "contracts": 105,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2159,14 +2153,14 @@
   "scml_agents.scml2023.collusion.team_150.AgentSDH": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 31,
+    "contracts": 24,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 88,
+    "contracts": 89,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2840,7 +2834,7 @@
   "scml_agents.scml2023.standard.team_140.AgentVSC": {
    "scml2020:2020": {
     "seeds": 2,
-    "contracts": 67,
+    "contracts": 63,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
@@ -2863,7 +2857,7 @@
    },
    "scml2020:2021": {
     "seeds": 2,
-    "contracts": 88,
+    "contracts": 89,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
