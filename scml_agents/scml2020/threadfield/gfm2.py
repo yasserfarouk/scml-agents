@@ -606,12 +606,12 @@ class MySpecialUtilityFunction(UtilityFunction):
         self.is_seller = is_seller
         self.awi = awi
 
+        # negmas no longer accepts issue_names (only names, unused by eval) or nmi (never passed
+        # by this agent: always None)
         super().__init__(
             name=name,
             reserved_value=reserved_value,
-            issue_names=issue_names,
             issues=issues,
-            nmi=nmi,
         )
 
     def eval(self, offer: "Outcome") -> Value:

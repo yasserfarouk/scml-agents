@@ -8,6 +8,12 @@ Unreleased
   times without changing any of its decisions (same offers, contracts and
   scores for fixed seeds), and removing it from ``FAILING_AGENTS``: its 2021
   tests now take under a minute
+* Letting GreedyFactoryManager2 and UnicornAgent (2020) run with current
+  NegMAS without changing their decisions: an unused ``issue_names``/``nmi``
+  argument, a utility-function class kept apart from ``self.ufun`` and
+  offers returned as tuples. MhiranoAgent (2020) gets the same kind of fixes
+  (``source``/``dest`` arguments, attribute access in a log message) but
+  still trips one of its own assertions in some worlds
 * ``get_agents(..., compatible_with=year, compatible_game=...)`` returns only
   the agents, of any year and track, that run in a world of that year with
   the installed SCML and NegMAS (e.g. every agent usable in SCML 2027), and

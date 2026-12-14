@@ -231,10 +231,11 @@ class PrintingAgent(SCML2020Agent):
         self.print(
             "|||{} Negotiation success w/ {}: ID({}) Agreement{} issue{}".format(
                 "Sell" if contract.annotation["seller"] == self.id else "Buy",
-                list(set(contract["partners"]) - {self.id})[0],
-                mechanism["id"][:4],
-                contract["agreement"],
-                str(mechanism["issues"]),
+                # attribute access: current negmas contracts/NMIs are not subscriptable
+                list(set(contract.partners) - {self.id})[0],
+                mechanism.id[:4],
+                contract.agreement,
+                str(mechanism.issues),
             )
         )
         super().on_negotiation_success(contract, mechanism)

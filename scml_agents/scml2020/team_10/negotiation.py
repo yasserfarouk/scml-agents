@@ -288,7 +288,8 @@ class MyFixedUtilityNegotiator(SAONegotiator):
         # remember the last proposal utility
         self.my_last_proposal_utility = best_proposal[OFFER_UTILITY]
 
-        return offer
+        # an outcome is a tuple: current negmas hashes offers (a list crashes the world)
+        return tuple(offer)
 
     def on_negotiation_end(self, state: MechanismState) -> None:
         self.fill_response_data(state, state.agreement)
@@ -557,7 +558,8 @@ class MyUtilityNegotiator(SAONegotiator):
         # remember the last proposal utility
         self.my_last_proposal_utility = best_proposal[OFFER_UTILITY]
 
-        return offer
+        # an outcome is a tuple: current negmas hashes offers (a list crashes the world)
+        return tuple(offer)
 
     def on_negotiation_end(self, state: MechanismState) -> None:
         self.fill_response_data(state, state.agreement)
@@ -713,12 +715,14 @@ class MySyncController(SAOSyncController):
         self._utility_threshold = utility_threshold
         self._best_utils: Dict[str, float] = {}
         self.unnecessary_percentage_threshold = unnecessary_percentage_threshold
+        # the utility function *class* used by create_ufun (current negmas only accepts a utility
+        # function instance in self.ufun)
         if ufun is not None:
-            self.ufun = ufun
+            self._ufun_type = ufun
         elif default_negotiator_type == MyFixedUtilityNegotiator:
-            self.ufun = MyUtilityFunction
+            self._ufun_type = MyUtilityFunction
         else:
-            self.ufun = MyRLUtilityFunction
+            self._ufun_type = MyRLUtilityFunction
         self.neg_history = {True: {}, False: {}}
         if load_model:
             self.seller_model = load_seller_neg_model(path=seller_model_path)
@@ -733,7 +737,7 @@ class MySyncController(SAOSyncController):
         self, is_seller: bool, issues=None, outcomes=None
     ) -> UtilityFunction:
         """Creates a utility function"""
-        return self.ufun(_is_seller=is_seller, parent=self, manager=self.__parent)
+        return self._ufun_type(_is_seller=is_seller, parent=self, manager=self.__parent)
 
     def create_negotiator(
         self,

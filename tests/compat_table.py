@@ -8,6 +8,7 @@ Usage (from the repository root; each group is one harness run with its own outp
 
     python -m tests.compat_table run [--seeds 1 2] [--steps 10] [--workers 4] [--only oneshot:2024]
     python -m tests.compat_table build    # results -> scml_agents/compatibility.json
+    python -m tests.compat_table build --update  # only the groups run now (with --only)
 
 An agent is *compatible* with a world group when it was tested there with at least two seeds and every
 run finished with no exception (invalid offers are allowed and counted). Runs in which the agent
@@ -141,6 +142,9 @@ def build(args) -> None:
 
     groups = rule_groups()
     agents: dict[str, dict] = {}
+    if args.update and TABLE.exists():
+        # keep the recorded cells of groups not rerun now
+        agents = json.loads(TABLE.read_text())["agents"]
     for fam, fam_groups in groups.items():
         for root in fam_groups:
             path = OUT / f"{fam}-{root}" / "results.jsonl"
@@ -151,6 +155,8 @@ def build(args) -> None:
             for line in path.read_text().splitlines():
                 r = json.loads(line)
                 recs.setdefault(r["agent"], []).append(r)
+            for cells in agents.values():
+                cells.pop(f"{fam}:{root}", None)
             for agent, rs in recs.items():
                 agents.setdefault(agent, {})[f"{fam}:{root}"] = _cell(rs)
     table = dict(
@@ -187,6 +193,11 @@ def main(argv=None) -> None:
         "--only", nargs="*", default=None, help="e.g. oneshot:2024 std:2027"
     )
     ap.add_argument("--agent", default=None)
+    ap.add_argument(
+        "--update",
+        action="store_true",
+        help="build: replace only the groups with results, keep the others from the current table",
+    )
     args = ap.parse_args(argv)
     if args.action == "groups":
         print(json.dumps(rule_groups(), indent=1))

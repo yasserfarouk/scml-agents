@@ -1197,10 +1197,11 @@ class MhiranoNegotiator(AspirationNegotiator):
         )
         super().on_negotiation_start(state=state)
 
-    def respond(self, state: MechanismState) -> "ResponseType":
+    # source/dest: passed by current negmas, not used by this negotiator
+    def respond(self, state: MechanismState, source=None) -> "ResponseType":
         return self.__parent.respond_(negotiator_id=self.name, state=state)
 
-    def propose(self, state: MechanismState) -> Optional["Outcome"]:
+    def propose(self, state: MechanismState, dest=None) -> Optional["Outcome"]:
         offer: "Outcome" = self.__parent.propose_(negotiator_id=self.name, state=state)
         if offer is not None:
             self.__parent.record_offer_(
