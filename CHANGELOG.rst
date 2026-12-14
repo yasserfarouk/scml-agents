@@ -16,17 +16,21 @@ Unreleased
   still trips one of its own assertions in some worlds
 * Merchant and Agent30 (2020) run again: they read NegMAS 0.8's presorted
   ``AspirationNegotiator`` state, which ``scml_agents/_negmas08.py`` now
-  recomputes exactly as NegMAS 0.8.9 did. Mediocre (2021) runs again (pandas
-  dtype change, contracts concluded after their delivery step, a missing
-  zero-weight guard) and leaves ``FAILING_AGENTS``. Larger fixes are listed
-  in ``FUTURE_AGENT_FIXES.md``
-* ``get_agents(..., compatible_with=year, compatible_game=...)`` returns only
-  the agents, of any year and track, that run in a world of that year with
-  the installed SCML and NegMAS (e.g. every agent usable in SCML 2027), and
-  ``compatible_agents``/``compatibility_table`` expose the data. It comes from
-  ``scml_agents/compatibility.json``, which ``tests/compat_table.py`` builds by
-  running every agent in each SCML world rule group (one run covers years
-  with identical rules, e.g. 2024-2026) and which records the versions used
+  recomputes exactly as NegMAS 0.8.9 did. MercuAgent (2020) runs again: its
+  shared utility function gets the outcome space of the negotiation it
+  serves. Mediocre (2021) runs again (pandas dtype change, contracts
+  concluded after their delivery step, a missing zero-weight guard) and
+  leaves ``FAILING_AGENTS``. Larger fixes are listed in
+  ``FUTURE_AGENT_FIXES.md``
+* ``get_agents(..., compatible_with=year)`` keeps, of the agents the other
+  arguments select, only those that run in a world of that year's competition (for 2027:
+  SCML2027OneShotWorld or SCML2027StdWorld) with the installed SCML and NegMAS: e.g.
+  ``get_agents("all", compatible_with=2027)`` lists every agent usable in
+  SCML 2027. ``compatible_agents``/``compatibility_table`` expose the data. It
+  comes from ``scml_agents/compatibility.json``, which ``tests/compat_table.py``
+  builds by running every agent in each SCML world rule group (one run covers
+  years with identical rules, e.g. 2024-2026) and which records the versions
+  used
 
 0.6.0 (2026.12.14)
 -------------------

@@ -1,5 +1,7 @@
 """Builds scml_agents/compatibility.json: which agents (of every year and track) run in which SCML worlds.
 
+Only the worlds each competition year used are tested (`COMPETITION_YEARS`).
+
 Worlds come in rule groups: a world class that defines nothing of its own (e.g. SCML2025OneShotWorld,
 a bare subclass of SCML2024OneShotWorld) plays by its parent's rules, so one run of the group's root
 covers every year of the group. The groups are derived from the installed SCML (``rule_groups``).
@@ -29,6 +31,17 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "compat_results" / "table"
 TABLE = ROOT / "scml_agents" / "compatibility.json"
 YEARS = range(2019, 2028)
+
+#: the years each world family was used in the SCML competition: OneShot from 2021, Std (rebuilt on
+#: OneShot's base) from 2024, the SCML2020World family for the 2020-2023 standard/collusion tracks.
+#: SCML also keeps SCML2024World ... SCML2027World in scml.scml2020 (aliases of SCML2021World) and
+#: SCML2020OneShotWorld, which no competition used: they are not tested.
+COMPETITION_YEARS = {
+    "oneshot": range(2021, 2028),
+    "std": range(2024, 2028),
+    "scml2020": range(2020, 2024),
+    "scml2019": range(2019, 2020),
+}
 
 #: world class name pattern and the harness track per world family
 FAMILIES = {
@@ -64,7 +77,7 @@ def rule_groups() -> dict[str, dict[int, list[int]]]:
         mod = importlib.import_module(mod_name)
         by_cls = {
             getattr(mod, pattern.format(y)): y
-            for y in YEARS
+            for y in COMPETITION_YEARS[fam]
             if hasattr(mod, pattern.format(y))
         }
         fam_groups: dict[int, list[int]] = {}
@@ -145,6 +158,10 @@ def build(args) -> None:
     if args.update and TABLE.exists():
         # keep the recorded cells of groups not rerun now
         agents = json.loads(TABLE.read_text())["agents"]
+        known = {f"{fam}:{root}" for fam, fg in groups.items() for root in fg}
+        for cells in agents.values():
+            for key in [k for k in cells if k not in known]:
+                del cells[key]
     for fam, fam_groups in groups.items():
         for root in fam_groups:
             path = OUT / f"{fam}-{root}" / "results.jsonl"

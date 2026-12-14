@@ -51,27 +51,31 @@ def test_group_members_define_nothing_of_their_own():
 
 
 @pytest.mark.parametrize("year", [2019, 2020, 2021, 2023, 2024, 2026, 2027])
-@pytest.mark.parametrize("game", [None, "oneshot", "std"])
-def test_get_agents_compatible_with(year, game):
-    if year < 2020 and game == "oneshot":
-        pytest.skip("no oneshot world in 2019")
-    ok = set(compatible_agents(year, game))
-    got = get_agents(
-        "all", track="any", compatible_with=year, compatible_game=game, as_class=False
-    )
+def test_get_agents_compatible_with(year):
+    ok = set(compatible_agents(year))
+    got = get_agents("all", track="any", compatible_with=year, as_class=False)
     assert set(got) == ok & _all_names()
     assert len(got) == len(set(got))
 
 
+def test_compatible_with_is_a_filter():
+    """It only narrows what the other arguments select (version is the submission year)."""
+    for version in (2020, 2024):
+        base = set(get_agents(version, track="any", as_class=False))
+        got = set(
+            get_agents(version, track="any", compatible_with=2027, as_class=False)
+        )
+        assert got == base & set(compatible_agents(2027))
+
+
 def test_compatible_years_in_a_group_agree():
     """2024-2026 play by the same rules: one test answers for all of them."""
-    for game in (None, "oneshot", "std"):
-        assert compatible_agents(2024, game) == compatible_agents(2026, game)
+    assert compatible_agents(2024) == compatible_agents(2026)
 
 
-def test_unknown_game_is_rejected():
+def test_unknown_year_is_rejected():
     with pytest.raises(ValueError):
-        compatible_agents(2027, "sabotage")
+        compatible_agents(2017)
 
 
 def _agent_modules_imported(kwargs: str) -> set[str]:

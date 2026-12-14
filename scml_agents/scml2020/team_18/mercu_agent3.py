@@ -46,6 +46,7 @@ from pprint import pformat
 from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple, Type, Union
 
 import numpy as np
+from negmas.common import PreferencesChange
 from negmas import (
     AgentMechanismInterface,
     AgentWorldInterface,
@@ -89,12 +90,13 @@ class MyNegotiator(SAONegotiator):
     This negotiator simply calls its controler for everything.
     """
 
-    def propose(self, state: MechanismState) -> Optional["Outcome"]:
+    # source/dest: passed by current negmas, not used by this agent
+    def propose(self, state: MechanismState, dest=None) -> Optional["Outcome"]:
         """Calls parent controller"""
         if self._Negotiator__parent:
             return self._Negotiator__parent.propose(self.id, state)
 
-    def respond(self, state: MechanismState) -> "ResponseType":
+    def respond(self, state: MechanismState, source=None) -> "ResponseType":
         """Calls parent controller"""
         if self._Negotiator__parent:
             return self._Negotiator__parent.respond(self.id, state)
@@ -208,15 +210,26 @@ class MyController(SAOController, Notifier):
             self.completed[negotiator_id] = False
         return joined
 
-    def propose(self, negotiator_id: str, state: MechanismState) -> Optional["Outcome"]:
-        self.__negotiator._nmi = self.negotiators[negotiator_id][0]._nmi
+    def _use_nmi(self, negotiator_id: str) -> None:
+        nmi = self.negotiators[negotiator_id][0]._nmi
+        self.__negotiator._nmi = nmi
+        # current negmas finds the utility range from the ufun's outcome space (negmas 0.8 used the
+        # negotiation's outcomes): give the shared ufun the swapped-in negotiation's space
+        if nmi is not None and self.ufun.outcome_space != nmi.outcome_space:
+            self.ufun.outcome_space = nmi.outcome_space
+            self.__negotiator.on_preferences_changed([PreferencesChange()])
+
+    def propose(
+        self, negotiator_id: str, state: MechanismState, dest=None
+    ) -> Optional["Outcome"]:
+        self._use_nmi(negotiator_id)
         return self.__negotiator.propose(state)
 
-    def respond(self, negotiator_id: str, state: SAOState) -> ResponseType:
+    def respond(self, negotiator_id: str, state: SAOState, source=None) -> ResponseType:
         # 必要数量達成済み
         if self.secured >= self.target:
             return ResponseType.END_NEGOTIATION
-        self.__negotiator._nmi = self.negotiators[negotiator_id][0]._nmi
+        self._use_nmi(negotiator_id)
         return self.__negotiator.respond(state=state)
 
     def __str__(self):

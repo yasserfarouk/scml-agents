@@ -493,41 +493,18 @@ def compatibility_table() -> dict:
 
 _COMPATIBILITY: dict | None = None
 
-#: world families of each game: std is SCML2019World in 2019, the SCML2020World family to 2023
-#: and the Std world from 2024
-_GAMES = {
-    "oneshot": lambda y: ("oneshot",),
-    "std": lambda y: (
-        ("scml2019",) if y == 2019 else ("scml2020",) if y < 2024 else ("std",)
-    ),
-    "scml2020": lambda y: ("scml2020",),
-}
 
+def compatible_agents(year: int) -> tuple[str, ...]:
+    """Full class names of all agents (of any year and track) that work under the rules of `year`.
 
-def compatible_agents(year: int, game: str | None = None) -> tuple[str, ...]:
-    """Full class names of all agents (of any year and track) that run in a world of `year`.
-
-    `game` picks the world as in `get_agents` (``compatible_game``); None means any game of that
-    year's competition (oneshot and std)."""
+    That is, they run in a world `year`'s competition used (2027: SCML2027OneShotWorld or
+    SCML2027StdWorld; 2021-2023: SCML<year>OneShotWorld or SCML<year>World; 2020: SCML2020World;
+    2019: SCML2019World)."""
     table = compatibility_table()
-    if game is None:
-        families = set(_GAMES["oneshot"](year) + _GAMES["std"](year))
-    elif game in ("standard", "collusion"):
-        families = set(_GAMES["std"](year))
-    elif game in _GAMES:
-        families = set(_GAMES[game](year))
-    else:
-        raise ValueError(
-            f"Unknown game {game}: use oneshot, std, scml2020 or None (any game of the year)"
-        )
-    groups = {
-        key
-        for key, w in table["worlds"].items()
-        if key.split(":")[0] in families and year in w["years"]
-    }
+    groups = {key for key, w in table["worlds"].items() if year in w["years"]}
     if not groups:
         raise ValueError(
-            f"No {game or 'competition'} world of {year} was tested: known worlds "
+            f"No world of the {year} competition was tested: known worlds "
             + ", ".join(f"{k} ({w['years']})" for k, w in table["worlds"].items())
         )
     return tuple(
@@ -550,7 +527,6 @@ def get_agents(  # type: ignore
     ignore_failing: bool = False,
     skip_failing_agents: bool = False,
     compatible_with: int | None = None,
-    compatible_game: str | None = None,
     as_class: Literal[False] = False,
 ) -> tuple[str, ...]: ...
 
@@ -568,7 +544,6 @@ def get_agents(
     ignore_failing: bool = False,
     skip_failing_agents: bool = False,
     compatible_with: int | None = None,
-    compatible_game: str | None = None,
     as_class: Literal[True] = True,
 ) -> tuple[type[Agent], ...]: ...
 
@@ -585,7 +560,6 @@ def get_agents(
     ignore_failing: bool = False,
     skip_failing_agents: bool = False,
     compatible_with: int | None = None,
-    compatible_game: str | None = None,
     as_class: bool = True,
 ) -> tuple[type[Agent] | str, ...]:
     """
@@ -611,16 +585,12 @@ def get_agents(
         skip_failing_agents: If true, agents marked as failing their tests (listed in
                         FAILING_AGENTS) are skipped. Absence from FAILING_AGENTS is the
                         default "passing" state. Equivalent to ignore_failing.
-        compatible_with: If given (a competition year, e.g. 2027), only agents that run in a world of
-                        that year with the installed SCML/NegMAS are returned, whatever year they come
-                        from: those recorded as ``ok`` in ``scml_agents/compatibility.json`` (tested with
-                        two or more seeds, no exception, at least one contract). Untested agents are
-                        excluded. See `compatible_agents`.
-        compatible_game: The world of `compatible_with` to check: "oneshot"; "std" (the year's
-                        standard game: SCML<year>StdWorld from 2024, the SCML2020World family from 2020
-                        to 2023, SCML2019World in 2019); "scml2020" (the SCML2020World-family world
-                        of that year, also after 2023); or None (default): any game of that year's
-                        competition (oneshot and std), so each agent runs in at least one of them.
+        compatible_with: A filter: if given (a year, e.g. 2027), only the agents (of those selected by the
+                        other arguments) that run in a world that year's competition used, with the
+                        installed SCML/NegMAS, are returned (2027: SCML2027OneShotWorld or
+                        SCML2027StdWorld; 2021-2023: the OneShot world or SCML<year>World). These are the agents recorded as ``ok`` in
+                        ``scml_agents/compatibility.json``: tested with two or more seeds, no exception,
+                        at least one contract. Untested agents are excluded. See `compatible_agents`.
     """
     if version in ("all", "any"):
         results = []
@@ -638,7 +608,6 @@ def get_agents(
                     ignore_failing=ignore_failing,
                     skip_failing_agents=skip_failing_agents,
                     compatible_with=compatible_with,
-                    compatible_game=compatible_game,
                 )
             )
         return tuple(results)
@@ -1408,7 +1377,7 @@ def get_agents(
     if ignore_failing or skip_failing_agents:
         classes = tuple(_ for _ in classes if _ not in FAILING_AGENTS.keys())
     if compatible_with is not None:
-        ok = set(compatible_agents(compatible_with, compatible_game))
+        ok = set(compatible_agents(compatible_with))
         classes = tuple(_ for _ in classes if _ in ok)
 
     if as_class:
