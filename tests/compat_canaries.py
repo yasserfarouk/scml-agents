@@ -7,9 +7,18 @@ from __future__ import annotations
 
 from scml.oneshot import OneShotAgent
 from scml.oneshot.common import QUANTITY, TIME, UNIT_PRICE
+from scml.scml2019.factory_managers.builtins import GreedyFactoryManager
+from scml.scml2020.agents import DecentralizingAgent
 from scml.std import StdAgent
 
-__all__ = ["RaiseInStep", "RaiseInPropose", "OutOfRangePrice", "StdRaiseInStep"]
+__all__ = [
+    "RaiseInStep",
+    "RaiseInPropose",
+    "OutOfRangePrice",
+    "StdRaiseInStep",
+    "SCML2020RaiseInStep",
+    "SCML2019RaiseInStep",
+]
 
 
 class RaiseInStep(OneShotAgent):
@@ -59,3 +68,13 @@ class StdRaiseInStep(StdAgent):
         from negmas import ResponseType
 
         return ResponseType.REJECT_OFFER
+
+
+class SCML2020RaiseInStep(DecentralizingAgent):
+    def step(self):
+        raise RuntimeError("canary: raise in SCML2020 step")
+
+
+class SCML2019RaiseInStep(GreedyFactoryManager):
+    def step(self):
+        raise RuntimeError("canary: raise in SCML2019 step")
