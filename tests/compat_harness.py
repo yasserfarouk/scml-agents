@@ -412,6 +412,8 @@ def worker(spec: dict[str, Any]) -> None:
     try:
         mod, name = spec["agent"].rsplit(".", 1)
         cls = getattr(importlib.import_module(mod), name)
+        if _is_adapted(spec["track"], cls):
+            base["adapted"] = True
     except BaseException as e:
         print(
             json.dumps(
@@ -458,16 +460,28 @@ def world_baseline(track: str, rules: str, n_steps: int, final: bool) -> str | N
     return None
 
 
+def _is_adapted(track: str, cls) -> bool:
+    """Whether the world runs `cls` through SCML's SCML2020 adapter (an SCML 2020-2023 standard agent
+    in a OneShot/Std world)."""
+    if track not in ("oneshot", "std"):
+        return False
+    from scml.oneshot import OneShotAgent
+
+    return not issubclass(cls, OneShotAgent)
+
+
 def _is_applicable(track: str, cls) -> bool:
     """Whether `cls` implements the agent API of the worlds of `track`.
 
     OneShot and Std worlds run any OneShotAgent-family agent (StdAgent is one; some std entries
-    are OneShotSyncAgents), SCML2020World-family worlds run SCML2020Agents and the 2019 world
-    runs FactoryManagers."""
+    are OneShotSyncAgents) and, through SCML's OneShotSCML2020Adapter (applied by the world),
+    SCML2020Agents; SCML2020World-family worlds run SCML2020Agents and the 2019 world runs
+    FactoryManagers."""
     if track in ("oneshot", "std"):
         from scml.oneshot import OneShotAgent
+        from scml.scml2020 import SCML2020Agent
 
-        return issubclass(cls, OneShotAgent)
+        return issubclass(cls, (OneShotAgent, SCML2020Agent))
     if track == "scml2020":
         from scml.scml2020 import SCML2020Agent
 
@@ -522,6 +536,7 @@ def collect_agents(
                 mod, cname = name.rsplit(".", 1)
                 cls = getattr(importlib.import_module(mod), cname)
                 item["applicable"] = _is_applicable(track, cls)
+                item["adapted"] = _is_adapted(track, cls)
             except BaseException as e:
                 item["applicable"] = True  # report the import error from the worker
                 item["import_error"] = f"{type(e).__name__}: {e}"[:300]
@@ -871,6 +886,11 @@ def main(argv=None):
         action="store_true",
         help="try every agent of every year and track whose API fits the world (not only the track's own)",
     )
+    ap.add_argument(
+        "--adapted-only",
+        action="store_true",
+        help="only agents the world runs through SCML's SCML2020 adapter",
+    )
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--worker", default=None, help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
@@ -885,6 +905,8 @@ def main(argv=None):
         print("self-test:", "OK" if not missed else "FAILED\n" + "\n".join(missed))
         return 1 if missed else 0
     items = collect_agents(args.track, args.years, args.agent, args.all_agents)
+    if args.adapted_only:
+        items = [i for i in items if i.get("adapted")]
     specs = [i for i in items if i["applicable"]]
     skipped = [i for i in items if not i["applicable"]]
     env = _environment()

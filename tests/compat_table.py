@@ -10,7 +10,7 @@ Usage (from the repository root; each group is one harness run with its own outp
 
     python -m tests.compat_table run [--seeds 1 2] [--steps 10] [--workers 4] [--only oneshot:2024]
     python -m tests.compat_table build    # results -> scml_agents/compatibility.json
-    python -m tests.compat_table build --update  # only the groups run now (with --only)
+    python -m tests.compat_table build --update  # only the cells run now (--only/--agent/--adapted-only)
 
 An agent is *compatible* with a world group when it was tested there with at least two seeds and every
 run finished with no exception (invalid offers are allowed and counted). Runs in which the agent
@@ -120,6 +120,8 @@ def run(args) -> None:
             ]
             if args.agent:
                 cmd += ["--agent", args.agent]
+            if args.adapted_only:
+                cmd += ["--adapted-only"]
             print(f"== {key} ->", out, flush=True)
             subprocess.run(cmd, cwd=ROOT, check=False)
 
@@ -146,6 +148,8 @@ def _cell(recs: list[dict]) -> dict:
         bad = next(r for r in recs if r["status"] != "ok")
         cell["status"] = bad["status"]
         cell["error"] = (bad.get("error") or "")[:300]
+    if any(r.get("adapted") for r in recs):
+        cell["adapted"] = True
     return cell
 
 
@@ -172,8 +176,6 @@ def build(args) -> None:
             for line in path.read_text().splitlines():
                 r = json.loads(line)
                 recs.setdefault(r["agent"], []).append(r)
-            for cells in agents.values():
-                cells.pop(f"{fam}:{root}", None)
             for agent, rs in recs.items():
                 agents.setdefault(agent, {})[f"{fam}:{root}"] = _cell(rs)
     table = dict(
@@ -211,9 +213,14 @@ def main(argv=None) -> None:
     )
     ap.add_argument("--agent", default=None)
     ap.add_argument(
+        "--adapted-only",
+        action="store_true",
+        help="run: only SCML 2020-2023 standard agents in the OneShot/Std worlds (through SCML's adapter)",
+    )
+    ap.add_argument(
         "--update",
         action="store_true",
-        help="build: replace only the groups with results, keep the others from the current table",
+        help="build: replace only the (group, agent) cells with results, keep the rest of the current table",
     )
     args = ap.parse_args(argv)
     if args.action == "groups":
