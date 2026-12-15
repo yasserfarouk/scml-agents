@@ -17,7 +17,7 @@ from scml.oneshot.rl.helpers import (
     discretize_and_clip,
     recover_offers,
 )
-from scml.oneshot.rl.observation import FlexibleObservationManager
+from scml.oneshot.rl.observation import FlexibleObservationEncoder
 from stable_baselines3 import PPO
 from stable_baselines3.common.base_class import BaseAlgorithm
 
@@ -38,7 +38,7 @@ def make_context(as_supplier: bool) -> GeneralContext:
     return MyConsumerContext()
 
 
-class MyObservationManager(FlexibleObservationManager):
+class MyObservationManager(FlexibleObservationEncoder):
     def __attrs_post_init__(self):
         p = self.context.extract_context_params(not self.reduce_space_size)
         if p.nlines:

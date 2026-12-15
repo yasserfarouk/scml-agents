@@ -6,7 +6,7 @@ from gymnasium import spaces
 from negmas.outcomes import Outcome
 from scml.oneshot.awi import OneShotAWI
 from scml.oneshot.context import ConsumerContext, GeneralContext, SupplierContext
-from scml.oneshot.rl.observation import FlexibleObservationManager
+from scml.oneshot.rl.observation import FlexibleObservationEncoder
 from stable_baselines3 import A2C
 from stable_baselines3.common.base_class import BaseAlgorithm
 
@@ -25,7 +25,7 @@ def make_context(as_supplier: bool) -> GeneralContext:
     return ConsumerContext()
 
 
-class MyObservationManager(FlexibleObservationManager):
+class MyObservationManager(FlexibleObservationEncoder):
     """This is my observation manager implementing encoding and decoding the state used by the RL algorithm"""
 
     def make_space(self) -> spaces.MultiDiscrete | spaces.Box:

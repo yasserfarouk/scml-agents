@@ -11,7 +11,7 @@ the authors and the ANAC 2024 SCML competition.
 # from scml_agents.scml2024.oneshot.team_miyajima_oneshot.cautious import CautiousOneShotAgent # なんかエラー
 from scml.oneshot.agent import OneShotSyncAgent
 from scml.oneshot.common import QUANTITY, TIME, UNIT_PRICE
-from scml.oneshot.rl.action import FlexibleActionManager
+from scml.oneshot.rl.action import FlexibleActionDecoder
 from scml.oneshot.rl.agent import OneShotRLAgent
 from scml.oneshot.rl.common import model_wrapper
 
@@ -131,13 +131,13 @@ class PPOAgent(OneShotRLAgent):
                 models=models,
                 fallback_type=CautiousOneShotAgent,
                 # create corresponding observation managers
-                observation_managers=(
+                observation_encoders=(
                     MyObservationManager(context=contexts[0]),
                     MyObservationManager(context=contexts[1]),
                 ),
-                action_managers=(
-                    FlexibleActionManager(context=contexts[0]),
-                    FlexibleActionManager(context=contexts[1]),
+                action_decoders=(
+                    FlexibleActionDecoder(context=contexts[0]),
+                    FlexibleActionDecoder(context=contexts[1]),
                 ),
             )
         )

@@ -127,13 +127,13 @@ class LitaAgentN(StdSyncAgent):
         kwargs.update(
             dict(
                 models=models,
-                observation_managers=(
+                observation_encoders=(
                     MyObservationManager(context=contexts[0]),
                     MyObservationManager(context=contexts[1]),
                 ),
-                action_managers=(
-                    FlexibleActionManager(context=contexts[0]),
-                    FlexibleActionManager(context=contexts[1]),
+                action_decoders=(
+                    FlexibleActionDecoder(context=contexts[0]),
+                    FlexibleActionDecoder(context=contexts[1]),
                 ),
             )
         )
