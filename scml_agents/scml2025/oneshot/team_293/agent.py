@@ -18,6 +18,9 @@ from scml.oneshot.rl.common import model_wrapper
 from .common import MODEL_PATH, MyObservationManager, TrainingAlgorithm
 from .mycontext import MyConsumerContext, MySupplierContext
 
+CODEC_SPACE = dict(reduce_space_size=True, max_group_size=2)
+"""Codec settings the shipped models were trained with (SCML's defaults when they were trained)."""
+
 """required Cautious"""
 import random
 
@@ -131,13 +134,14 @@ class PPOAgent(OneShotRLAgent):
                 models=models,
                 fallback_type=CautiousOneShotAgent,
                 # create corresponding observation managers
+                # the trained models expect these codec spaces: pinned so they do not follow SCML's defaults
                 observation_encoders=(
-                    MyObservationManager(context=contexts[0]),
-                    MyObservationManager(context=contexts[1]),
+                    MyObservationManager(context=contexts[0], **CODEC_SPACE),
+                    MyObservationManager(context=contexts[1], **CODEC_SPACE),
                 ),
                 action_decoders=(
-                    FlexibleActionDecoder(context=contexts[0]),
-                    FlexibleActionDecoder(context=contexts[1]),
+                    FlexibleActionDecoder(context=contexts[0], **CODEC_SPACE),
+                    FlexibleActionDecoder(context=contexts[1], **CODEC_SPACE),
                 ),
             )
         )
