@@ -21,12 +21,11 @@ from negmas import (
     ResponseType,
     SAOResponse,
 )
-from scml.oneshot.agents import (
-    GreedySyncAgent,
-)
 
 # required for development
 from scml.scml2020.common import QUANTITY, UNIT_PRICE
+
+from scml_agents._scml084 import GreedySyncAgent
 
 __all__ = [
     "PDPSyncAgent",

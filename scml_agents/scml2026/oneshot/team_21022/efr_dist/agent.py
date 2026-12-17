@@ -30,7 +30,8 @@ from typing import Optional
 from negmas import ResponseType, SAOResponse
 from negmas.outcomes import Outcome
 from scml.oneshot import QUANTITY, TIME, UNIT_PRICE
-from scml.oneshot.agents import SyncRandomOneShotAgent
+
+from scml_agents._scml084 import SyncRandomOneShotAgent
 
 from .infoset import (
     InfosetKey,

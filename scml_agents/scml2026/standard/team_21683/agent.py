@@ -28,7 +28,8 @@ from itertools import combinations
 
 from negmas.sao import ResponseType, SAOResponse
 from scml.oneshot import QUANTITY, TIME, UNIT_PRICE
-from scml.std.agents import SyncRandomStdAgent
+
+from scml_agents._scml084 import SyncRandomStdAgent
 
 
 def powerset(iterable):

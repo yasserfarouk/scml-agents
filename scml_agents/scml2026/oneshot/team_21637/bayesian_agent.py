@@ -9,7 +9,8 @@ from typing import Any
 
 from negmas import Contract, Outcome, SAOResponse, ResponseType
 from scml.oneshot import QUANTITY, TIME, UNIT_PRICE
-from scml.oneshot.agents.rand import SyncRandomOneShotAgent, powerset
+
+from scml_agents._scml084 import SyncRandomOneShotAgent, powerset
 
 
 class BayesianAgent(SyncRandomOneShotAgent):

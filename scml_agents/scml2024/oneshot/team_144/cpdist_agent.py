@@ -8,6 +8,8 @@ from negmas import ResponseType
 from negmas.sao.common import SAOResponse
 from scml.oneshot import *
 
+from scml_agents._scml084 import SyncRandomOneShotAgent
+
 __all__ = ["CPDistAgent"]
 
 

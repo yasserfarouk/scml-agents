@@ -10,7 +10,8 @@ from typing import Literal
 
 from negmas import Outcome, ResponseType, SAOResponse, SAOState
 from scml.oneshot.common import QUANTITY, TIME, UNIT_PRICE
-from scml.std.agents.rand import SyncRandomStdAgent
+
+from scml_agents._scml084 import SyncRandomStdAgent
 
 StrategyName = Literal["baseline", "optimize", "search", "game", "hybrid"]
 
