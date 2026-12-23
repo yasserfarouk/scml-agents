@@ -1,9 +1,20 @@
 Changelog
 =========
 
-Unreleased
-----------
+0.7.0 (2026.12.23)
+-------------------
 
+* Requiring SCML 0.10.0, whose RL codec names (``FlexibleActionDecoder`` etc.)
+  the 2025 agents now use
+* Fixing MMM (2020), whose accept-everything negotiator did not take NegMAS's
+  ``source`` argument; Agent30 (2020), which read the NMI of negotiations that
+  had already ended; RTAgent (2024 oneshot), which unpacked a None offer when
+  it needed nothing more; PeakPact (2024 oneshot), which divided by zero when it
+  accepted all offers; and UnicornAgent (2020), whose checkpoints recent
+  PyTorch versions refuse to load by default
+* Pinning the codec spaces that the shipped models of PPOAgent (2025 oneshot)
+  were trained with, and freezing the SCML built-in agents that submissions
+  inherit from, so that SCML releases do not change how these agents behave
 * Speeding up GoldfishParetoEmpiricalGodfatherAgent (2021 oneshot) 2.4 to 6
   times without changing any of its decisions (same offers, contracts and
   scores for fixed seeds), and removing it from ``FAILING_AGENTS``: its 2021
@@ -16,11 +27,11 @@ Unreleased
   still trips one of its own assertions in some worlds
 * The compatibility table also records SCML 2020-2023 standard agents in
   the 2024+ OneShot/Std worlds, which run them through SCML's
-  ``OneShotSCML2020Adapter`` (cells marked ``adapted``). Those cells were
-  run with SCML master d808518, which fixes that adapter (SCML 0.9.0 crashes
-  most of them): 36 run under the 2027 Std rules and 35 under the 2027
-  OneShot rules, so ``compatible_with=2027`` lists 145 agents. Releasing
-  scml-agents with these cells needs an SCML release with the fix
+  ``OneShotSCML2020Adapter`` (cells marked ``adapted``; SCML 0.9.0 crashed
+  most of them, SCML 0.10.0 fixes the adapter): 36 run
+  under the 2027 Std rules and 35 under the 2027 OneShot rules. The whole table
+  was run with SCML 0.10.0 and NegMAS 0.19.1; ``compatible_with=2027`` lists
+  145 agents
 * Merchant and Agent30 (2020) run again: they read NegMAS 0.8's presorted
   ``AspirationNegotiator`` state, which ``scml_agents/_negmas08.py`` now
   recomputes exactly as NegMAS 0.8.9 did. MercuAgent (2020) runs again: its

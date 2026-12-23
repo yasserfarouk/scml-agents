@@ -18,7 +18,6 @@ recorded in `scml_agents/compatibility.json` (rebuild with `python -m tests.comp
 
 SCML's OneShot and Std worlds run `SCML2020Agent`s through its own `OneShotSCML2020Adapter`
 (cells marked `"adapted": true` in `compatibility.json`). SCML 0.9.0's adapter crashed most of
-them; SCML master (d808518, not yet released) fixes it, and the table's adapted cells were run
-with it: 36 of the agents then run under the 2027 Std rules and 35 under the 2027 OneShot rules.
+them; SCML 0.10.0 fixes it: 36 of the agents then run under the 2027 Std rules and 35 under the 2027 OneShot rules.
 Still failing there (agent-side, not investigated): MontyHall, UnicornAgent, MercuAgent,
 AgentProjectGC, BIUDODY, CharliesAgent(Collusion), YIYAgent, SkyAgent, Lobster.

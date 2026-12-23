@@ -105,6 +105,16 @@ class ProtectedSyncController(SyncController):
         return {nid: self.best_proposal(nid)[0] for nid in offers.keys()}
 
     def counter_all(self, offers, states):
+        # current NegMAS clears the NMI of negotiations that ended: nothing to respond to there
+        offers = {
+            nid: o
+            for nid, o in offers.items()
+            if self.negotiators[nid][0].nmi is not None
+        }
+        if not offers:
+            return {}
+        states = {nid: s for nid, s in states.items() if nid in offers}
+
         # find the best offer
         negotiator_ids = list(offers.keys())
         utils = np.array(

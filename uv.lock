@@ -2223,7 +2223,7 @@ wheels = [
 
 [[package]]
 name = "negmas"
-version = "0.18.0"
+version = "0.19.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -2255,9 +2255,9 @@ dependencies = [
     { name = "typer" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fe/13/c94b09ae6acb0571c35fc080754235c94a9d656fb9bd7837259159b78731/negmas-0.18.0.tar.gz", hash = "sha256:fae1a587f1d7ff3d226bed6f7597b1fa280ba3ac29ef240800234b2d8b491d05", size = 1080320, upload-time = "2026-12-13T02:27:33.554Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/3b/753ff57dee9962483f66cd34bb89cebbeb34552d8d91a61c4a783a806dee/negmas-0.19.1.tar.gz", hash = "sha256:f06ab34b25b2ddb7fc68120e862160ba45277c34b83764abab69cc8ce9e00849", size = 1089082, upload-time = "2026-12-17T00:42:54.653Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/70/37/462880ba48f8d4599d9ed0f08123fea5c6d2c8305cee9fd309926ed6be4e/negmas-0.18.0-py3-none-any.whl", hash = "sha256:368a5d96da8693ad3e482e14e6cf1b6b88ae4c2840d44d0748be45a3d3d2f0a7", size = 1192999, upload-time = "2026-12-13T02:27:31.878Z" },
+    { url = "https://files.pythonhosted.org/packages/91/af/fe0b6f64c39cc9f2fed5036dcae469f20d27c017aac6c6d1492cd36928c5/negmas-0.19.1-py3-none-any.whl", hash = "sha256:485c07ca118b97d62b0adf0b6550f462b901a5432f0d5ab559efe303cd0fe5f2", size = 1200264, upload-time = "2026-12-17T00:42:53.029Z" },
 ]
 
 [[package]]
@@ -3743,7 +3743,7 @@ wheels = [
 
 [[package]]
 name = "scml"
-version = "0.9.0"
+version = "0.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -3759,14 +3759,14 @@ dependencies = [
     { name = "pytest" },
     { name = "seaborn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/aa/49/f089bae7d3ce1c60ad02569eec8d5b6c6d2ba5b9d1577c2ee52a90ccd3c1/scml-0.9.0.tar.gz", hash = "sha256:67472a49e5f7a1430972988125113bea1292faf208dc3fd6416131e7b4d8010b", size = 30968937, upload-time = "2026-12-14T02:41:36.68Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/40/ef/7c7ef05dbd4072d03992e27453eff68a467a562d3d792c7ada4fecf1b162/scml-0.10.0.tar.gz", hash = "sha256:6d812a68169a98c76cc99609665e3fde0f40760020b8c8776116002f1d589989", size = 31508100, upload-time = "2026-12-23T09:43:51.539Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/99/49/dec2bb08f4d79304edfb20d004e8ca05aca7303ef58f40333dda23691749/scml-0.9.0-py3-none-any.whl", hash = "sha256:be30cdef972daa54a6ba11394214bba4517c1afaa20bee2db20ab649adc2c4f3", size = 484533, upload-time = "2026-12-14T02:41:34.939Z" },
+    { url = "https://files.pythonhosted.org/packages/99/56/1ab0b10266fe4f6ebdfe35346d9c6eb185cc3f2923eb1d4e84371ed2a579/scml-0.10.0-py3-none-any.whl", hash = "sha256:be2d85ead5f813823351017f2889e27f2e9592299c9e1d47e308b978fc7a4e09", size = 915993, upload-time = "2026-12-23T09:43:48.437Z" },
 ]
 
 [[package]]
 name = "scml-agents"
-version = "0.6.0"
+version = "0.7.0"
 source = { editable = "." }
 dependencies = [
     { name = "click" },
@@ -3799,7 +3799,7 @@ requires-dist = [
     { name = "prettytable" },
     { name = "pulp" },
     { name = "python-constraint" },
-    { name = "scml", specifier = ">=0.9.0" },
+    { name = "scml", specifier = ">=0.10.0" },
     { name = "stable-baselines3" },
     { name = "tensorboard", specifier = ">=2.20.0" },
     { name = "tensorflow" },

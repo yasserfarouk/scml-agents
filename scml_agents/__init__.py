@@ -23,7 +23,7 @@ from .agents import (
 # Seed torch whenever NEGMAS_RAND_SEED asks for a seed (a no-op otherwise)
 _register_seeder()
 
-__version__ = "0.6.0"
+__version__ = "0.7.0"
 
 __all__ = [
     "__version__",

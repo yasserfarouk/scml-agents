@@ -176,11 +176,11 @@ class UtilityModel(nn.Module, autograd.Function):
 
 def load_seller_utiltiy_model(_class=UtilityModel, path=UTILITY_SELL_PATH):
     model = _class(is_seller=True)
-    model.load_state_dict(torch.load(path))
+    model.load_state_dict(torch.load(path, weights_only=False))
     return model
 
 
 def load_buyer_utility_model(_class=UtilityModel, path=UTILITY_BUY_PATH):
     model = _class(is_seller=False)
-    model.load_state_dict(torch.load(path))
+    model.load_state_dict(torch.load(path, weights_only=False))
     return model

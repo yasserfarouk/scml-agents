@@ -127,6 +127,8 @@ def run(args) -> None:
 
 
 def _cell(recs: list[dict]) -> dict:
+    # small worlds (e.g. the 2027 OneShot ones) may have no place for the agent with some seeds
+    recs = [r for r in recs if r["status"] != "not_tested"] or recs
     statuses = [r["status"] for r in recs]
     seeds = len([r for r in recs if r.get("seed") is not None])
     contracts = [r.get("contracts") for r in recs]

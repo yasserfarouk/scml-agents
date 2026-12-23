@@ -186,11 +186,11 @@ class NegModel(nn.Module, autograd.Function):
 
 def load_seller_neg_model(_class=NegModel, path=NEG_SELL_PATH):
     model = _class(is_seller=True)
-    model.load_state_dict(torch.load(path))
+    model.load_state_dict(torch.load(path, weights_only=False))
     return model
 
 
 def load_buyer_neg_model(_class=NegModel, path=NEG_BUY_PATH):
     model = _class(is_seller=False)
-    model.load_state_dict(torch.load(path))
+    model.load_state_dict(torch.load(path, weights_only=False))
     return model

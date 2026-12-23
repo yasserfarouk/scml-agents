@@ -25,10 +25,10 @@ __all__ = ["MMM"]
 
 
 class YesMan(RandomNegotiator):
-    def respond_(self, state):
-        return self.respond(state)
+    def respond_(self, state, source=None):
+        return self.respond(state, source)
 
-    def respond(self, state):
+    def respond(self, state, source=None):
         return ResponseType.ACCEPT_OFFER
 
 

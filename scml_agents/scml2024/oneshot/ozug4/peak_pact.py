@@ -319,8 +319,9 @@ class PeakPact(OneShotSyncAgent):
         updated_shortage = (
             updated_needs - total_quantity_will_be_rejected
         )  # remaining shortage
-        distributed_shortage_amount = updated_shortage / (
-            n_partners - n_less_partners
+        # (the amount is not used when all partners' offers are accepted: avoid dividing by zero then)
+        distributed_shortage_amount = updated_shortage / max(
+            1, n_partners - n_less_partners
         )  # equally distribute the shortage amount
 
         # update the response dict with the actual responses

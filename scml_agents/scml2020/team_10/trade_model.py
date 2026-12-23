@@ -133,5 +133,5 @@ class Model(nn.Module):
 
 def load_trade_model(_class=Model, path=TRADE_INPUT_PATH):
     model = _class()
-    model.load_state_dict(torch.load(path))
+    model.load_state_dict(torch.load(path, weights_only=False))
     return model

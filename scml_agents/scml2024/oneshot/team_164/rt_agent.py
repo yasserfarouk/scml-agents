@@ -107,7 +107,10 @@ class RTAgent(SimpleAgent):
         nmi = self.get_nmi(negotiator_id)
         if not nmi:
             return None
-        offer = list(super().propose(negotiator_id, state))
+        offer = super().propose(negotiator_id, state)
+        if offer is None:
+            return None
+        offer = list(offer)
         if self._is_selling(nmi):
             partner = nmi.annotation["buyer"]
             if partner not in self.buyer_list:
