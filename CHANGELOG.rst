@@ -11,7 +11,9 @@ Changelog
   ``source`` argument; Agent30 (2020), which read the NMI of negotiations that
   had already ended; RTAgent (2024 oneshot), which unpacked a None offer when
   it needed nothing more; PeakPact (2024 oneshot), which divided by zero when it
-  accepted all offers; and UnicornAgent (2020), whose checkpoints recent
+  accepted all offers; BIUDODY (2020), whose controller refused every
+  negotiation it was asked to join and gave its utility function no outcome
+  space; and UnicornAgent (2020), whose checkpoints recent
   PyTorch versions refuse to load by default
 * Pinning the codec spaces that the shipped models of PPOAgent (2025 oneshot)
   were trained with, and freezing the SCML built-in agents that submissions

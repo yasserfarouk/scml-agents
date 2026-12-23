@@ -18,6 +18,7 @@ from negmas import (
     UtilityFunction,
     Value,
 )
+from negmas.common import PreferencesChange
 from negmas.events import Notification, Notifier
 from negmas.helpers import instantiate
 from scml.scml2020 import (
@@ -214,23 +215,35 @@ class DanasController(UpdateUfunc, SAOController, Notifier):
         ufun: Optional["UtilityFunction"] = None,
         role: str = "agent",
     ) -> bool:
-        raise Exception()
-        # joined = super().join(negotiator_id, nmi, state, ufun=ufun, role=role)
-        # if joined:
-        #     self.completed[negotiator_id] = False
-        # return joined
+        joined = super().join(
+            negotiator_id, nmi, state, preferences=preferences, ufun=ufun, role=role
+        )
+        if joined:
+            self.completed[negotiator_id] = False
+        return joined
 
-    def propose(self, negotiator_id: str, state: MechanismState) -> Optional["Outcome"]:
+    def _use_nmi(self, negotiator_id: str) -> None:
         self.set_ufun_members(negotiator_id)
-        self.__negotiator._nmi = self.negotiators[negotiator_id][0]._nmi
+        nmi = self.negotiators[negotiator_id][0]._nmi
+        self.__negotiator._nmi = nmi
+        # current negmas finds the utility range from the ufun's outcome space (negmas 0.8 used the
+        # negotiation's outcomes): give the shared ufun the swapped-in negotiation's space
+        if nmi is not None and self.ufun.outcome_space != nmi.outcome_space:
+            self.ufun.outcome_space = nmi.outcome_space
+            self.__negotiator.on_preferences_changed([PreferencesChange()])
+
+    # source/dest: passed by current negmas, not used by this agent
+    def propose(
+        self, negotiator_id: str, state: MechanismState, dest=None
+    ) -> Optional["Outcome"]:
+        self._use_nmi(negotiator_id)
         a = self.__negotiator.propose(state)
         return a
 
-    def respond(self, negotiator_id: str, state: SAOState) -> ResponseType:
+    def respond(self, negotiator_id: str, state: SAOState, source=None) -> ResponseType:
         if self.secured >= self.target:
             return ResponseType.END_NEGOTIATION
-        self.set_ufun_members(negotiator_id)
-        self.__negotiator._nmi = self.negotiators[negotiator_id][0]._nmi
+        self._use_nmi(negotiator_id)
         a = self.__negotiator.respond(state=state)
         return a
 

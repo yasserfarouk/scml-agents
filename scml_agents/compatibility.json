@@ -1138,69 +1138,69 @@
   },
   "scml_agents.scml2020.team_29.BIUDODY": {
    "oneshot:2021": {
-    "seeds": 2,
+    "seeds": 4,
     "contracts": 10,
     "invalid_offers": 0,
-    "exceptions": 3,
+    "exceptions": 0,
     "status": "crash",
-    "error": "Exception: ",
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'",
     "adapted": true
    },
    "oneshot:2023": {
-    "seeds": 2,
+    "seeds": 4,
     "contracts": 10,
     "invalid_offers": 0,
-    "exceptions": 3,
+    "exceptions": 0,
     "status": "crash",
-    "error": "Exception: ",
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'",
     "adapted": true
    },
    "oneshot:2024": {
-    "seeds": 2,
+    "seeds": 4,
     "contracts": 10,
     "invalid_offers": 0,
-    "exceptions": 3,
+    "exceptions": 0,
     "status": "crash",
-    "error": "Exception: ",
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'",
     "adapted": true
    },
    "oneshot:2027": {
-    "seeds": 5,
+    "seeds": 3,
     "contracts": 20,
     "invalid_offers": 0,
-    "exceptions": 6,
-    "status": "exception",
-    "error": "Traceback (most recent call last):\n  File \"/private/tmp/claude-501/s/211339930492/scratchpad/venv/lib/python3.12/site-packages/negmas/situated/world.py\", line 1200, in call\n    result = method(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/tmp/claude-501/s/211339930492/scratc",
+    "exceptions": 0,
+    "status": "crash",
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'",
     "adapted": true
    },
    "std:2024": {
-    "seeds": 2,
-    "contracts": 0,
+    "seeds": 4,
+    "contracts": 55,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
-    "error": "Exception: ",
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'",
     "adapted": true
    },
    "std:2027": {
-    "seeds": 2,
-    "contracts": 0,
+    "seeds": 4,
+    "contracts": 27,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "crash",
-    "error": "Exception: ",
+    "error": "AttributeError: 'NoneType' object has no attribute 'items'",
     "adapted": true
    },
    "scml2020:2020": {
-    "seeds": 2,
-    "contracts": 41,
+    "seeds": 4,
+    "contracts": 161,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
    },
    "scml2020:2021": {
-    "seeds": 2,
-    "contracts": 88,
+    "seeds": 4,
+    "contracts": 163,
     "invalid_offers": 0,
     "exceptions": 0,
     "status": "ok"
