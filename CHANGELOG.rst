@@ -4,7 +4,7 @@ Changelog
 0.7.0 (2026.12.23)
 -------------------
 
-* Requiring SCML 0.10.0, whose RL codec names (``FlexibleActionDecoder`` etc.)
+* Requiring NegMAS 0.19.1 and SCML 0.10.0, whose RL codec names (``FlexibleActionDecoder`` etc.)
   the 2025 agents now use, and PuLP below 4, which removed a function that
   MontyHall (2020) and NVMFactoryManager (2019) call
 * Fixing MMM (2020), whose accept-everything negotiator did not take NegMAS's
