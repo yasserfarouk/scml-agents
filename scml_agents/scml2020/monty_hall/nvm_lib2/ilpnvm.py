@@ -98,7 +98,7 @@ def construct_ILP():
     print(model)
     # Generate the integer 0/1 decision variables. There are two kinds: inn_vars[t][k] and out_vars[t][k]
     # inn_vars[t][k] == 1 iff in the business plan the agent tries to buy k inputs at time t
-    inn_vars = pulp.LpVariable.dicts(
+    inn_vars = model.add_variable_dicts(
         "inn",
         ((t, k) for t, k in it.product(range(0, T), range(0, q_max))),
         lowBound=0,
@@ -106,7 +106,7 @@ def construct_ILP():
         cat="Integer",
     )
     # out_vars[t][k] == 1 iff in the business plan the agent tries to sell k inputs at time t
-    out_vars = pulp.LpVariable.dicts(
+    out_vars = model.add_variable_dicts(
         "out",
         ((t, k) for t, k in it.product(range(0, T), range(0, q_max))),
         lowBound=0,
@@ -166,10 +166,10 @@ print(model)
 
 def get_solved_plan():
     t0_solve = time.time()
-    model.solve()
+    result = model.solve()
     solve_time = time.time() - t0_solve
     print(
-        f"it took {solve_time: .4f} sec to solve, result = {pulp.LpStatus[model.status]}"
+        f"it took {solve_time: .4f} sec to solve, result = {getattr(result, 'status', result)}"
     )
     total_time = time.time() - t0
     print(

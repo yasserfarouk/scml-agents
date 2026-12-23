@@ -21,7 +21,7 @@ dependencies = [
     "negmas>=0.19.1",
     "torch>=2.2.0",  # Minimum version for macOS stability
     "numpy",
-    "pulp<4",  # PuLP 4 removed LpVariable.dicts, used by MontyHall (2020) and NVM (2019)
+    "pulp>=3.3.2",  # LpProblem.add_variable_dicts; PuLP 4 (Python 3.12+) finds the CBC installed by mip
     "xgboost",
     "tensorflow",
     "python-constraint",

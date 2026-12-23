@@ -1,6 +1,8 @@
 from prettytable import PrettyTable
 from pulp import *
 
+import pulp  # after the star import, which may bind "pulp" to the submodule pulp.pulp
+
 
 def solve_mp_nvp_lp(
     p_out: dict,
@@ -30,9 +32,9 @@ def solve_mp_nvp_lp(
     """
     mpnvp_lp = LpProblem(name="mpnvp-lp", sense=LpMaximize)
 
-    x = LpVariable.dicts("x", range(0, time_horizon), 0)
-    y = LpVariable.dicts("y", range(0, time_horizon), 0)
-    z = LpVariable.dicts("z", range(0, time_horizon), 0)
+    x = mpnvp_lp.add_variable_dicts("x", range(0, time_horizon), 0)
+    y = mpnvp_lp.add_variable_dicts("y", range(0, time_horizon), 0)
+    z = mpnvp_lp.add_variable_dicts("z", range(0, time_horizon), 0)
 
     # The objective is composed of stuff that is being decided plus the input/output contracts.
     mpnvp_lp += sum(
@@ -75,15 +77,20 @@ def solve_mp_nvp_lp(
             mpnvp_lp += y[t] <= q_out[t]
 
     # Solve the LP
-    mpnvp_lp.solve()
+    result = mpnvp_lp.solve()
+    # PuLP 4 returns statistics (an infeasible LP may be "undefined" there), PuLP 3 the status number
+    if hasattr(result, "has_solution"):
+        infeasible = not result.has_solution
+    else:
+        infeasible = result == -1
 
     # DEBUG print the LP.
     if verbose:
         # print(mpnvp_lp)
-        print(f"Status: {pulp.LpStatus[mpnvp_lp.status]}")
+        print(f"Status: {getattr(result, 'status', result)}")
 
     # Get the status of the LP. If the LP is infeasible, the value is -infty. Otherwise, is the value of the objective function.
-    if pulp.LpStatus[mpnvp_lp.status] == "Infeasible":
+    if infeasible:
         return float("-inf")
     else:
         if verbose:

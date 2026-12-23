@@ -344,7 +344,7 @@ class NVMLib2:
         model = pulp.LpProblem("Business_Plan_Solver", pulp.LpMaximize)
         # Generate the integer 0/1 decision variables. There are two kinds: inn_vars[t][k] and out_vars[t][k]
         # inn_vars[t][k] == 1 iff in the business plan the agent tries to buy k inputs at time t
-        inn_vars = pulp.LpVariable.dicts(
+        inn_vars = model.add_variable_dicts(
             "inn",
             (
                 (t, k)
@@ -357,7 +357,7 @@ class NVMLib2:
             cat="Integer",
         )
         # out_vars[t][k] == 1 iff in the business plan the agent tries to sell k inputs at time t
-        out_vars = pulp.LpVariable.dicts(
+        out_vars = model.add_variable_dicts(
             "out",
             (
                 (t, k)
@@ -392,7 +392,7 @@ class NVMLib2:
         if optimistic:
             # ToDo: add redundant constraint that models: the number of inputs == number of outputs
             # Constraints that ensure there are enough outputs to sell at each time step.
-            right_hand_size = current_inventory
+            right_hand_size = int(current_inventory)  # PuLP 4 rejects numpy integers
             for t in range(self.current_time, self.current_time + T):
                 model += (
                     sum(out_vars[t, k] * k for k in range(0, q_max)) <= right_hand_size
@@ -402,7 +402,7 @@ class NVMLib2:
                 )
         else:
             # Constraints that ensure there are enough outputs, in expectation, to sell at each time step.
-            right_hand_size = current_inventory
+            right_hand_size = int(current_inventory)  # PuLP 4 rejects numpy integers
             for t in range(self.current_time, self.current_time + T):
                 model += (
                     sum(out_vars[t, k] * out[t][k] for k in range(0, q_max))

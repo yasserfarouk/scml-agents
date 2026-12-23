@@ -5,8 +5,10 @@ Changelog
 -------------------
 
 * Requiring NegMAS 0.19.1 and SCML 0.10.0, whose RL codec names (``FlexibleActionDecoder`` etc.)
-  the 2025 agents now use, and PuLP below 4, which removed a function that
-  MontyHall (2020) and NVMFactoryManager (2019) call
+  the 2025 agents now use
+* Supporting PuLP 4 (and 3.3.2 on Python 3.11) in MontyHall (2020) and
+  NVMFactoryManager (2019), with the same plans as before, and fixing the
+  latter's status check, which failed with every recent PuLP
 * Fixing MMM (2020), whose accept-everything negotiator did not take NegMAS's
   ``source`` argument; Agent30 (2020), which read the NMI of negotiations that
   had already ended; RTAgent (2024 oneshot), which unpacked a None offer when

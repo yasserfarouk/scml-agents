@@ -34,24 +34,24 @@ def solve_signer(buy_contracts: list, sel_contracts: list, prints: bool = False)
         return partial_buy_sum
 
     t0 = time.time()
+    # Generate the pulp problem.
+    model = pulp.LpProblem("Contract_Signer_Solver", pulp.LpMaximize)
+
     # Decision variables
-    buy_sign_vars = pulp.LpVariable.dicts(
+    buy_sign_vars = model.add_variable_dicts(
         "buy_sign",
         (i for i, _ in enumerate(buy_contracts)),
         lowBound=0,
         upBound=1,
         cat="Integer",
     )
-    sel_sign_vars = pulp.LpVariable.dicts(
+    sel_sign_vars = model.add_variable_dicts(
         "sel_sign",
         (i for i, _ in enumerate(sel_contracts)),
         lowBound=0,
         upBound=1,
         cat="Integer",
     )
-
-    # Generate the pulp problem.
-    model = pulp.LpProblem("Contract_Signer_Solver", pulp.LpMaximize)
 
     # The objective function is profit.
     model += pulp.lpSum(
@@ -107,11 +107,11 @@ def solve_signer(buy_contracts: list, sel_contracts: list, prints: bool = False)
         model += sum(l) <= sum(m) - sum(r)
 
     t0_solve = time.time()
-    model.solve()
+    result = model.solve()
     print(f"it took {time_to_generate_ILP: .4f} to generate the ILP")
     solve_time = time.time() - t0_solve
     print(
-        f"it took {solve_time: .4f} sec to solve, result = {pulp.LpStatus[model.status]}"
+        f"it took {solve_time: .4f} sec to solve, result = {getattr(result, 'status', result)}"
     )
     time.time() - t0
     print(
