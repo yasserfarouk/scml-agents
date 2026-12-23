@@ -21,7 +21,7 @@ dependencies = [
     "negmas>=0.18.0",
     "torch>=2.2.0",  # Minimum version for macOS stability
     "numpy",
-    "pulp",
+    "pulp<4",  # PuLP 4 removed LpVariable.dicts, used by MontyHall (2020) and NVM (2019)
     "xgboost",
     "tensorflow",
     "python-constraint",

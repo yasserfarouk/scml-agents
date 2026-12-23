@@ -3797,7 +3797,7 @@ requires-dist = [
     { name = "negmas", specifier = ">=0.18.0" },
     { name = "numpy" },
     { name = "prettytable" },
-    { name = "pulp" },
+    { name = "pulp", specifier = "<4" },
     { name = "python-constraint" },
     { name = "scml", specifier = ">=0.10.0" },
     { name = "stable-baselines3" },
