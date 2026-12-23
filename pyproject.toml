@@ -18,7 +18,7 @@ requires-python = ">=3.11"
 dependencies = [
     "click>=6.0",
     "scml>=0.10.0",
-    "negmas>=0.18.0",
+    "negmas>=0.19.1",
     "torch>=2.2.0",  # Minimum version for macOS stability
     "numpy",
     "pulp<4",  # PuLP 4 removed LpVariable.dicts, used by MontyHall (2020) and NVM (2019)
